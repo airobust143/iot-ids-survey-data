@@ -1,0 +1,16 @@
+#Q C8|large language models transformers network intrusion detection IoT|15
+1|w:0507c60e-d51c-481f-8498-c041ea23d572|A. S. Almadhor|2025|Scientific Reports|Evaluating large transformer models for anomaly detection of resource-constrained IoT devices for IDS
+2|w:42f87cc5-2b6a-428e-a351-30d29dcbb2dd|S.-M. Tseng|2024|Future Internet|Multi-Class Intrusion Detection Based on Transformer for IoT Networks Using CIC-IoT-2023 Dataset
+3|w:213414d6-aa2d-4c2b-88dc-e13dae9be58a|U. C. Akuthota|2025|IEEE Internet of Things Journal|Transformer-Based Intrusion Detection for IoT Networks
+4|w:5ca94260-9b58-4933-8ac5-421faa8e4273|D. Alhafi|2026|Sensors|CyberRoBERTa: A Lightweight Transformer-Based Language Model for IoT Intrusion Detection
+5|w:da4d9f88-0345-4124-a4fb-53b1fae76f30|F. Adjewa|2026|Sensors|From Edge Transformer to IoT Decisions: Offloaded Embeddings for Lightweight Intrusion Detection
+6|w:b1386216-1db0-4031-a76b-a1afc3c7cda9|S. AboulEla|2025|IEEE SysCon|Enhancing IoT Intrusion Detection With Transformer-Based Network Traffic Classification
+7|w:6a822bdb-93df-4d3b-9077-319bdb81d308|C. Zhang|2025|Sensors|Research on Intrusion Detection Method Based on Transformer and CNN-BiLSTM in IoT
+8|w:d95bb626-94a1-41b2-a227-bfe65f146792|H. S. Abdalameer|2025|J. Al-Qadisiyah Computer Science and Mathematics|IoT Intrusion Detection Using Transformer-Based Anomaly Learning
+9|w:26099634-f0cc-47dd-a794-7019c5c9cc10|A. Kusumastuti|2025|DATA (conference)|Anomaly Detection in IoT Networks: A Performance Comparison of Transformer, 1D-CNN, and GrowNet on Bot-IoT
+10|w:0177c67d-9d27-43da-a95c-059f72c88606|Z. Maasaoui|2024|IEEE/ACS AICCSA|Anomaly Based Intrusion Detection Using Large Language Models
+11|w:0aec7935-a263-451a-9dea-c124adc35296|M. D. AlGarni|2026|Sensors|Toward a Hybrid Intrusion Detection Framework for IIoT Using a Large Language Model
+12|w:563f1635-dc7f-494b-a114-677d0d116cf3|P. R. B. Houssel|2024|IEEE/ACM BDCAT|Towards Explainable Network Intrusion Detection using Large Language Models
+13|w:c896df86-eda5-4b8f-b968-7a70bb7cdf0f|H. Ma|2025|Scientific Reports|An IoT intrusion detection framework based on feature selection and LLM fine-tuning
+14|w:177eb15f-bee2-401e-ba81-72c60d6aa9c3|L. Mehavilla|2026|Artificial Intelligence Review|Evaluating LLM effectiveness for flow-based intrusion detection: a comparative study with ML and DL baselines
+15|w:b3b90c7c-42b4-4158-ac97-d7d4cb53673c|I. A. Fares|2025|IEEE Open J. Commun. Society|Deep Transfer Learning Based on Hybrid Swin Transformers With LSTM for IDS in IoT

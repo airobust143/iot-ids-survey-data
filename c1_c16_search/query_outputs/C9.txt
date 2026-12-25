@@ -1,0 +1,13 @@
+#Q C9|class imbalance rare attacks IoT intrusion detection oversampling GAN evaluation metrics|12
+1|w:176ade91-62f8-4406-b0ea-c980e5d5a34f|I. I. Ioannou|2026|Sensors|Generative Adversarial Networks for Energy-Aware IoT Intrusion Detection: Benchmark of GAN Architectures
+2|w:f71e28a4-bf0c-47bd-b123-2e98507938c6|S. Menssouri|2025|IEEE ICC Workshops|A Conditional Tabular GAN-Enhanced Intrusion Detection System for Rare Attacks in IoT Networks
+3|w:529bfeaa-9d3c-4adc-ba78-6b9be6c97cb5|H. Ding|2023|IEEE TIFS|TMG-GAN: GAN-Based Imbalanced Learning for Network Intrusion Detection
+4|w:52edd812-d83f-4299-9c80-368e5dd6638d|H. M. Dinh|2026|Pragmatic Cybersecurity|Investigating Oversampling Techniques to Mitigate Class Imbalance in Network Intrusion Detection Datasets
+5|w:b03d2a2f-4a69-4a0d-9ade-2992113b2ac0|Z. Anbiaee|2025|Electronics|FIGS: A Realistic Intrusion-Detection Framework for Highly Imbalanced IoT Environments
+6|w:0184baaf-0b89-44cf-a019-371c2f7338c4|A. Debelie|2026|Technologies|Class-Specific GAN-Based Minority Data Augmentation for Cyberattack Detection Using UWF-ZeekData22
+7|w:1ba18d97-4b59-4f9e-bd79-43cc2e186cdb|B. L. Sharma|2023|Computers & Electrical Engineering|Anomaly based network intrusion detection for IoT attacks using deep learning technique
+8|w:8d1bfed6-a6f4-4a28-be7f-49887747d19c|Y. Zhang|2025|Applied Sciences|A Review of DL Applications in IDS: Spatiotemporal Feature Extraction and Data Imbalance
+9|w:e1866d94-baac-4b81-95ca-c7b5928a1270|E. Sanchez-Carballo|2026|arXiv|Latent Diffusion for IoT Attack Data Generation in Intrusion Detection
+10|w:57df2c7a-36a8-4ef4-80b1-7dafa233855b|X. Liu|2021|Security and Communication Networks|A GAN and Feature Selection-Based Oversampling Technique for Intrusion Detection
+11|w:34f1e23c-c25e-4f10-bb8a-df0a89026f93|S. Sapre|2021|IEEE CCNC|A Comprehensive Data Sampling Analysis Applied to the Classification of Rare IoT Network Intrusion Types
+12|w:66d683bf-983f-49c7-866f-63ce4c20327a|Y. N. Rao|2023|Sensors|An Imbalanced GAN-Based Approach for Network Intrusion Detection in an Imbalanced Dataset

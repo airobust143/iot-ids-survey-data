@@ -1,0 +1,11 @@
+#Q C11|graph neural network intrusion detection IoT network flows|10
+1|w:d8cf5b29-aa58-414c-801a-888e72710d41|W. W. Lo|2022|IEEE/IFIP NOMS|E-GraphSAGE: A Graph Neural Network based Intrusion Detection System for IoT
+2|w:de7062d8-ef11-474c-83d3-8e1e1307090d|L. Lin|2024|J. Supercomputing|E-GRACL: an IoT intrusion detection system based on graph neural networks
+3|w:feb7e095-e2a6-4149-8edc-c243f7bb39b0|W. E. Villegas-Ch|2025|IEEE Access|Intrusion Detection in IoT Networks Using Dynamic Graph Modeling and Graph-Based Neural Networks
+4|w:7066357c-dfee-43a9-9e26-86b922b7ac5f|T. Ngo|2025|Information|Optimizing IoT Intrusion Detection: A GNN Approach with Attribute-Based Graph Construction
+5|w:992383af-7405-4a7b-8d4e-bb794dbc0f87|O. Bondar|2025|Grail of Science (conference proceedings)|Graph Neural Network-Based Intrusion Detection for IoT: Performance and Comparative Analysis
+6|w:c16501d2-7155-45d4-8483-469ce10cd4a7|T. Altaf|2023|Internet of Things|A new concatenated Multigraph Neural Network for IoT intrusion detection
+7|w:988920fa-b31f-4854-a044-f1852e5c0008|R. Xu|2024|Computer Networks|Applying self-supervised learning to network intrusion detection for network flows with graph neural network
+8|w:c3f2fd20-e372-457e-8221-75320ebae3de|J. Xia|2026|J. King Saud Univ. Computer and Information Sciences|SketchSAGE: Enabling efficient IoT network intrusion detection based on graph neural networks
+9|w:580b669b-8c0d-466c-864a-e785e79bf2d1|S. Yang|2025|Symmetry|Industrial IoT Intrusion Detection System Based on Graph Neural Network
+10|w:ecd60bec-9159-4284-ae5f-c2950cfe360c|E. Caville|2022|Knowledge-Based Systems|Anomal-E: A self-supervised network intrusion detection system based on graph neural networks

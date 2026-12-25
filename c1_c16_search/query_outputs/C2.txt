@@ -1,0 +1,21 @@
+#Q C2|adversarial attacks against machine learning network intrusion detection systems|20
+1|w:30cc7b1d-d73d-457f-bc11-8813fb209392|E. Alhajjar|2021|Expert Systems with Applications|Adversarial machine learning in Network Intrusion Detection Systems
+2|w:38247a9f-4d4e-443e-b6e7-05cede965b34|K. He|2023|IEEE Commun. Surveys & Tutorials|Adversarial Machine Learning for Network Intrusion Detection Systems: A Comprehensive Survey
+3|w:42e8f21d-aa37-4262-a618-781d30c8e443|G. Apruzzese|2022|Digital Threats: Research and Practice|Modeling Realistic Adversarial Attacks against Network Intrusion Detection Systems
+4|w:242993da-301c-4303-9442-4055fcc107a2|A. Alotaibi|2023|Future Internet|Adversarial ML Attacks against Intrusion Detection Systems: A Survey on Strategies and Defense
+5|w:6fac8709-75eb-4a16-9281-5e2efd1cfc3a|C. Zhang|2022|IEEE/ACM Trans. Networking|Adversarial Attacks Against Deep Learning-Based NIDS and Defense Mechanisms
+6|w:76246abe-4e79-4a3b-a436-0eb2f0938ccc|E. Alshahrani|2022|PLoS ONE|Adversarial attacks against supervised ML based network intrusion detection systems
+7|w:bbc24a90-bf14-43c7-aa74-563f89238c2c|J. Vitorino|2023|Computers & Security|SoK: Realistic adversarial attacks and defenses for intelligent network intrusion detection
+8|w:0e85166a-73df-45c7-b041-8154b2cc9467|H. Jmila|2022|Computer Networks|Adversarial machine learning for network intrusion detection: A comparative study
+9|w:b5433fad-671e-4165-988e-6554c03f56ab|M. Catillo|2024|ARES|Towards realistic problem-space adversarial attacks against ML in network intrusion detection
+10|w:23bbd87f-bf12-4c3f-ab36-52dc2018ebe1|K. Roshan|2023|Computer Communications|Untargeted white-box adversarial attack with heuristic defence methods in real-time DL-based NIDS
+11|w:ea88b536-dad5-4db5-bc76-15d179536a9d|S. Ennaji|2025|IEEE Access|Adversarial Challenges in Network Intrusion Detection Systems: Research Insights and Future Prospects
+12|w:7125f963-cf42-4e7e-929c-6373dcaf9dff|H. Zhang|2025|IEEE TDSC|Explainable and Transferable Adversarial Attack for ML-Based Network Intrusion Detectors
+13|w:a0b544e4-c2cf-41bd-b94c-7805d8f4cd33|Z. Lin|2022|LNCS (PAKDD workshop)|IDSGAN: Generative Adversarial Networks for Attack Generation Against Intrusion Detection
+14|w:74ef8cf5-cd6b-4c10-8a47-f7552f123596|I. Debicha|2023|Computers & Security|Adv-Bot: Realistic adversarial botnet attacks against network intrusion detection systems
+15|w:f747361f-c5ef-468c-866f-930b7530ac9f|S. Sharma|2024|Electronics|A Systematic Study of Adversarial Attacks Against Network Intrusion Detection Systems
+16|w:24c09006-43df-4799-b537-a7bf6bd5a75d|B. C. Chung|2026|IEEE Access|A DeepSHAP-Based Adversarial Attack on ML-Based Network Intrusion Detection
+17|w:04303304-40d0-46e4-abd7-b1f2754e85ad|A. F. Mukeri|2022|Int. J. Wireless and Microwave Technologies|Adversarial ML Attacks and Defenses in Network Intrusion Detection Systems
+18|w:2d56f3ab-6784-44af-a375-7e8f254c0788|H. A. Alatwi|2021|arXiv|Adversarial Machine Learning In Network Intrusion Detection Domain: A Systematic Review
+19|w:c0b25cbb-95ef-47bb-ab7f-a175f05f3413|Y. H. S. S. Phaneedra|2026|IJSRET|Analysis and Classification of Adversarial ML Attacks Against ML-Based NIDS
+20|w:38881008-cf6f-4874-bb1d-aa3b27c5cd74|R. Sheatsley|2022|Journal of Computer Security|Adversarial examples for network intrusion detection systems

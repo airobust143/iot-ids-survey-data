@@ -1,0 +1,16 @@
+#Q C6|explainable AI intrusion detection IoT SHAP LIME interpretability|15
+1|w:1ca46779-3cf7-47d9-bc8b-198bc2f6a366|D. Gaspar|2024|IEEE Access|Explainable AI for Intrusion Detection Systems: LIME and SHAP Applicability on Multi-Layer Perceptron
+2|w:eb92c1c3-19cd-4c92-91ee-c308f5026f80|F. Ebrahimi|2025|Cybersecurity|Intrusion detection in the IoT using convolutional neural networks: an explainable AI approach
+3|w:cc828dbe-30ba-468d-93cd-9d9365f6aea9|B. L. Sharma|2023|Expert Systems with Applications|Explainable artificial intelligence for intrusion detection in IoT networks: A deep learning based approach
+4|w:8455254e-9cbb-47c3-9c97-3c7509cabf62|Z. Abou El Houda|2022|IEEE Open J. Commun. Society|"Why Should I Trust Your IDS?": An Explainable Deep Learning Framework for IDS in IoT Networks
+5|w:beea5f70-0902-4836-b79c-ec0a23f5b78d|T. B. Ogunseyi|2025|Sensors|An Explainable LSTM-Based Intrusion Detection System Optimized by Firefly Algorithm for IoT Networks
+6|w:9af9bc9b-769b-4a9e-b7be-5ae77928300a|K. P. Sharma|2025|Scientific Reports|Interpretable intrusion detection for IoT using a self-attention-based explainable AI framework
+7|w:0fdb15e6-2df8-4b64-93eb-2a4d5afa1c42|J. Munilla|2026|Sensors|Evaluation of Explainable AI in IoT Intrusion Detection Systems Under DeepFool Adversarial Conditions
+8|w:e8e565e9-448a-4d7b-bb14-6f0528dce3af|L. A. C. Ahakonye|2024|IEEE Internet of Things Magazine|Machine Learning Explainability for Intrusion Detection in the Industrial Internet of Things
+9|w:08cff758-d370-4e04-9b7f-6c624aebb8f3|M. M. Shtayat|2023|IEEE Access|An Explainable Ensemble Deep Learning Approach for Intrusion Detection in IIoT
+10|w:057cdd60-25cd-4672-bad1-254e898f9979|V. Z. Mohale|2025|Frontiers in Computer Science|Evaluating ML-based intrusion detection systems with explainable AI: enhancing transparency and interpretability
+11|w:e6c104e4-119d-4611-b18e-0acb900a4b16|M. A. Bilal|2025|IEEE Access|Federated Learning With Explainable AI for Malicious Traffic Detection in IoT Networks
+12|w:df5785e6-6b42-46f1-8343-a190183e22c6|T.-T.-H. Le|2022|Sensors|Classification and Explanation for IDS Based on Ensemble Trees and SHAP Method
+13|w:3b708ec8-d67e-4d6d-a8a0-5e4f5c0ecd47|J. S. Abdullah|2026|ACM CPSIoTSec workshop|Explanation Stability in IoT Intrusion Detection: A Comparative Study of SHAP and LIME
+14|w:540d9fbd-27b1-4a15-8aec-b568dac12974|B. Nugraha|2025|Annals of Telecommunications|A versatile XAI-based framework for efficient and explainable intrusion detection systems
+15|w:8c1c974e-d428-43b5-92cf-fe934af3fe6e|M. Keshk|2023|Information Sciences|An explainable deep learning-enabled intrusion detection framework in IoT networks

@@ -1,0 +1,11 @@
+#Q C1|machine learning anomaly detection IoT network intrusion detection|10
+1|w:4f0e609e-3b89-40f4-b9b9-0ef77dd5e63d|S. H. Rafique|2024|Sensors|Machine Learning and Deep Learning Techniques for IoT Network Anomaly Detection: Current Research Trends
+2|w:863e557e-765d-452c-a622-7bc5d97686f0|I. Ullah|2021|IEEE Access|Design and Development of a Deep Learning-Based Model for Anomaly Detection in IoT Networks
+3|w:761cbb13-73b9-45fc-96fe-18e4b4025dc3|T. Saba|2022|Computers & Electrical Engineering|Anomaly-based intrusion detection system for IoT networks through deep learning model
+4|w:51c926c6-c2b2-4cc3-a376-deb260fd003d|Z. Liu|2020|icABCD (conference)|Anomaly Detection on IoT Network Intrusion Using Machine Learning
+5|w:6c1fb4f8-755d-40ee-b082-fcf2faaa8229|Y. K. Saheed|2022|Alexandria Engineering Journal|A machine learning-based intrusion detection for detecting IoT network attacks
+6|w:d61e95d1-fc0b-4712-bbb8-23bc26dee862|M. A. Alsoufi|2024|CMES|Anomaly-Based Intrusion Detection Model Using Deep Learning for IoT Networks
+7|w:9d33642f-c2c5-4bdf-9f0e-f0ce49bca149|L. Sana|2024|IEEE Access|Securing the IoT Cyber Environment: Enhancing Intrusion Anomaly Detection With Vision Transformers
+8|w:1ba18d97-4b59-4f9e-bd79-43cc2e186cdb|B. L. Sharma|2023|Computers & Electrical Engineering|Anomaly based network intrusion detection for IoT attacks using deep learning technique
+9|w:7e3183a9-ccc6-4213-89f6-518ba4f6a2fa|E. Altulaihan|2024|Sensors|Anomaly Detection IDS for Detecting DoS Attacks in IoT Networks Based on ML Algorithms
+10|w:ec8a54b9-e84f-4202-a54e-e278df3f51f8|L. Alsbatin|2026|Mesopotamian J. CyberSecurity|Enhancing IoT Network Security: A Machine Learning-Driven Framework for Real-Time Intrusion Detection

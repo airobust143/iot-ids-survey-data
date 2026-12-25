@@ -1,0 +1,13 @@
+#Q C10|poisoning attacks robust aggregation federated intrusion detection IoT non-IID|12
+1|w:0f7ad8ac-78a1-47f3-8cbf-ae2faa2e06b8|I. A. Soomro|2025|IEEE Trans. Network and Service Management|SecureDyn-FL: A Robust Privacy-Preserving Federated Learning Framework for Intrusion Detection in IoT
+2|w:d929d3df-da9a-4a19-a489-049a28c6b953|T. T. Thein|2023|Future Generation Computer Systems|Personalized federated learning-based intrusion detection system: Poisoning attack and defense
+3|w:16bdf473-2770-436a-8868-a4f83a002062|N. R. Alkazaz|2026|Int. J. Safety and Security Engineering|FedSecure: Robust and Privacy-Preserving Intrusion Detection for IoT Networks Using FL under Poisoning
+4|w:dd49beea-8f19-42dc-b2a7-ceccd7193ef2|C. Gutti|2025|IEEE Access|Federated Learning for Distributed IoT Security: A Privacy-Preserving Approach to Intrusion Detection
+5|w:dcef2f48-79f3-452b-88cf-c4f272a8619d|R. Nayak|2026|Discover Artificial Intelligence|Byzantine-resilient federated edge intrusion detection for heterogeneous IoT networks under non-IID conditions
+6|w:ea718a6d-b09f-4c62-bc7d-a3f190929983|Q. Li|2025|IEEE TrustCom|Intrusion Detection via Federated Learning: Tackling Non-IID Data and Poisoning Attacks
+7|w:e84081c4-afa8-4bad-9254-e61c02da54fe|K. M. Sameera|2025|J. Information Security and Applications|WeiDetect: Weibull distribution-based defense against poisoning attacks in FL for NIDS
+8|w:c23bae43-d757-4f67-912e-548bd62891c3|H. Jeong|2026|LNICST|FedCC: Robust Federated Learning Against Model Poisoning Attacks
+9|w:f1c2e5a5-b9af-476a-a6e6-06f197210fd2|M. A. P. Putra|2026|ICMIC|FedPurge: Byzantine-Robust Federated Aggregation via Cosine Filtering and Trusted-Subset Median for 6G Edge IDS
+10|w:0593a619-9864-411c-ba85-b918c4f340d6|S. Sun|2024|LNCS|FedMADE: Robust Federated Learning for Intrusion Detection in IoT Networks Using a Dynamic Aggregation Method
+11|w:6ae908ae-7045-4c11-9a62-43de5af5b1f7|S. Ullah|2026|IEEE Open J. Commun. Society|Spectre-Fed: Robust-Private IoT Intrusion Detection via Hybrid Adversarial Training
+12|w:eb33b633-ad7d-43f2-8e70-37bb9b96eade|V. Rey|2022|Computer Networks|Federated learning for malware detection in IoT devices

@@ -1,0 +1,21 @@
+#Q C3|federated learning intrusion detection Internet of Things|20
+1|w:3f8a5b63-6a96-4ffe-8461-5958008223b5|A. Karunamurthy|2025|Scientific Reports|An optimal federated learning-based intrusion detection for IoT environment
+2|w:e5e496aa-4ab4-43c2-bf00-02eed8a8f6d4|A. Belenguer|2025|Computer Networks|A Review of Federated Learning Applications in Intrusion Detection Systems
+3|w:1a10c1a2-1be4-4efc-adb0-3d845164e572|E. M. Campos|2021|Computer Networks|Evaluating Federated Learning for intrusion detection in Internet of Things: Review and challenges
+4|w:8665aeb4-1cd4-4653-9029-151b21b03f69|S. Agrawal|2022|Computer Communications|Federated Learning for intrusion detection system: Concepts, challenges and future directions
+5|w:8934ab02-6dbe-43ae-9974-482ee84d55c2|N. A. Hamad|2025|IEEE Access|Systematic Analysis of Federated Learning Approaches for Intrusion Detection in the Internet of Things Environment
+6|w:48dd3182-3db4-4aa8-90ce-3a30fa505f10|B. Buyuktanir|2025|Cluster Computing|Federated learning in intrusion detection: advancements, applications, and future directions
+7|w:dd49beea-8f19-42dc-b2a7-ceccd7193ef2|C. Gutti|2025|IEEE Access|Federated Learning for Distributed IoT Security: A Privacy-Preserving Approach to Intrusion Detection
+8|w:ec537010-521b-47cd-9677-d048c90d2a52|M. M. Rashid|2023|Network|A Federated Learning-Based Approach for Improving Intrusion Detection in Industrial Internet of Things Networks
+9|w:9a32f74a-d4be-495b-95e9-b597ef2466ae|R. Lazzarini|2023|AI|Federated Learning for IoT Intrusion Detection
+10|w:18b123b0-090e-4c76-90ff-4fc945601247|B. Olanrewaju-George|2024|Cyber Security and Applications|Federated learning-based intrusion detection system for the internet of things using unsupervised and supervised deep learning models
+11|w:856f471f-2db3-4f16-9804-5ad24c86c4f9|D. Torre|2025|ACM TOSEM|Toward Enhancing Privacy Preservation of a Federated Learning CNN Intrusion Detection System in IoT
+12|w:3fd3c2ac-6b43-484b-b4fe-3aff833e5374|M. Kamran|2026|Scientific Reports|A blockchain-assisted secure federated learning architecture for intrusion detection in IoT networks
+13|w:6af28e00-dfea-4965-895c-c864d42e6dba|A. Vyas|2024|IEEE Access|Privacy-Preserving Federated Learning for Intrusion Detection in IoT Environments: A Survey
+14|w:c9ff3e6f-90e0-4ab8-896c-b08bba47936f|S. Mankotia|2026|J. Cybersecurity and Privacy|FedPrIDS: Privacy-Preserving Federated Learning for Collaborative Network Intrusion Detection in IoT
+15|w:2f257597-b7e6-488a-acf1-5151681ba7be|S. Alamro|2025|Computers, Materials & Continua|Securing IoT Devices with Federated Learning: A Privacy-Preserving Approach for Distributed Intrusion Detection
+16|w:1a361966-c390-43a0-8965-c7836afef1e9|H. Peng|2025|Sensors|FD-IDS: Federated Learning with Knowledge Distillation for Intrusion Detection in Non-IID IoT Environments
+17|w:ad5d7bd1-60ef-46af-9214-63cc8e95435e|A. Khraisat|2025|Discover Internet of Things|Federated learning for intrusion detection in IoT environments: a privacy-preserving strategy
+18|w:87f5cf8f-d3b3-4644-be9b-99b3ec9bba39|M. A. Bilal|2026|Scientific Reports|Dataset-centric evaluation of federated intrusion detection models in IoT networks
+19|w:0bc99c01-7d1b-4b21-8b85-9e62ff38d7a3|J. Huang|2024|Sensors|Improved Intrusion Detection Based on Hybrid Deep Learning Models and Federated Learning
+20|w:3ed1cbf7-a493-4b76-9463-0a905ea50cb5|J. Shen|2024|IEEE ICC|Effective Intrusion Detection in Heterogeneous IoT Networks via Ensemble Knowledge Distillation-Based Federated Learning

@@ -1,0 +1,21 @@
+#Q C14|real-world deployment field evaluation of machine learning intrusion detection in IoT networks|20
+1|w:506ee3ec-3502-46c7-8c78-68d21925c9f5|N. Albanbay|2025|J. Sensor and Actuator Networks|Federated Learning-Based Intrusion Detection in IoT Networks: Performance Evaluation and Data Scaling Study
+2|w:eb1630fd-66c5-426b-ad6e-f7e8c5836aee|S. S. Ismail|2025|IEEE Access|Intrusion Detection in IoT and IIoT: Comparing Lightweight ML Techniques
+3|w:edc61d86-6cf6-49ca-af6b-485ccf452156|S. Jamshidi|2025|Computers & Industrial Engineering|Evaluating machine learning-driven intrusion detection systems in IoT: Performance and energy consumption
+4|w:8b975a2c-68fe-45dd-98ec-d2a4f8dfc2eb|A. K. Shaikhanova|2025|Sensors|Security Audit of IoT Device Networks: A Reproducible ML Framework for Threat Detection
+5|w:811b06b4-fb60-4f86-b396-6548f088a423|X. Saez-de-Camara|2023|Computers & Security|Clustered federated learning architecture for network anomaly detection in large scale heterogeneous IoT networks
+6|w:5521e202-529c-49c0-8c01-cb95d35dbe70|T. B. Ogunseyi|2026|Sensors|Performance Analysis of Explainable DL-Based IDS for IoT Networks: A Systematic Review
+7|w:5c6cf627-f946-4f10-9ae2-96f39821e6f1|M. Devine|2025|Electronics|Federated Machine Learning to Enable Intrusion Detection Systems in IoT Networks
+8|w:c3afface-1ba6-4c95-9473-8add4ba54542|J. Ashraf|2025|Applied Sciences|Making a Real-Time IoT Network Intrusion-Detection System Using a Realistic BoT-IoT Dataset
+9|w:02b32239-61c6-45b2-9dd4-006b11c8e459|G. Thamilarasu|2019|Sensors|Towards Deep-Learning-Driven Intrusion Detection for the Internet of Things
+10|w:13cce43a-457f-44aa-a3ba-2e851d267dc1|S. Sallam|2026|IoT (MDPI)|Intrusion Detection on the IoT: A Comprehensive Review and Gap Analysis Toward Real-Time, Lightweight, Adaptive Security
+11|w:0662d992-6ccc-4804-bab6-07ac4626ee0e|D. H. V. Reddy|2026|Frontiers in Big Data|A dataset-centric review of IoT and IIoT intrusion detection
+12|w:bfc40249-32ce-49be-9a6b-9e84e0e47ae9|Y. Boulkhiout|2026|Statistics, Optimization & Information Computing|An Empirical Comparative Review of Classifiers for Real-Time IoT Cyber Attack Detection
+13|w:8f008397-49bf-407a-add1-42097ee889b2|K. Kostas|2025|IEEE Networking Letters|Individual Packet Features are a Risk to Model Generalization in ML-Based Intrusion Detection
+14|w:5203ade0-0fcd-4ee3-b93a-21522c2fbfc8|A. Kumar|2026|IET Networks|Deep Learning Approaches for Intrusion Detection in IoT Networks: A PRISMA-Guided Systematic Review
+15|w:c61d541f-5802-4ee3-8dfb-c5b6000c320c|A. Dominguez Campos|2024|IEEE Access|Intrusion Detection for IoT Environments Through Side-Channel and Machine Learning Techniques
+16|w:a96b4c9d-0063-46bf-9b90-901fab1a4f89|E. Fernandez-Morales|2026|IEEE Internet of Things Journal|Deep Learning Approaches for Intrusion Detection in IoT Environments: A Systematic Literature Review
+17|w:a5c565e1-bf84-4661-a32a-fed72743a029|U. S. Roy|2026|arXiv|Unmasking Shortcut Learning in IoT Intrusion Detection
+18|w:6190400e-26da-4e40-becd-ff61d1ae0191|O. Bankole|2026|Asian J. Advanced Research and Reports|A Multi-Dimensional Evaluation Framework for IoT Intrusion Detection
+19|w:24e1705d-dfaf-4d89-abd5-8abbf9db42f6|A. Verma|2019|Wireless Personal Communications|Machine Learning Based Intrusion Detection Systems for IoT Applications
+20|w:c851fea8-236b-4052-9525-585b6874cfa1|G. Apruzzese|2023|IEEE EuroS&P|SoK: Pragmatic Assessment of Machine Learning for Network Intrusion Detection

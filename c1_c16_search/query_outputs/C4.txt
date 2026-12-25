@@ -1,0 +1,21 @@
+#Q C4|IoT intrusion detection datasets quality generalization cross-dataset evaluation machine learning|20
+1|w:0662d992-6ccc-4804-bab6-07ac4626ee0e|D. H. V. Reddy|2026|Frontiers in Big Data|A dataset-centric review of IoT and IIoT intrusion detection: realism, evaluation biases, and future research directions
+2|w:eb1630fd-66c5-426b-ad6e-f7e8c5836aee|S. S. Ismail|2025|IEEE Access|Intrusion Detection in IoT and IIoT: Comparing Lightweight ML Techniques Using TON_IoT, WUSTL-IIOT-2021, and EdgeIIoTset
+3|w:f5702812-d6b8-4149-aa77-dce31a0ccd56|M. Rodriguez|2026|Internet of Things|A rule-based label harmonization framework for cross-dataset IoT intrusion detection
+4|w:8fd14e33-3fec-4af1-be46-22802efae46b|T. M. Booij|2021|IEEE Internet of Things Journal|ToN_IoT: The Role of Heterogeneity and the Need for Standardization of Features and Attack Types
+5|w:6e5ca887-fb2f-4e40-988f-fb8ee125ca18|F. Gutierrez-Portela|2023|IEEE Access|Enhancing Intrusion Detection in IoT Communications Through ML Model Generalization With a New Dataset (IDSAI)
+6|w:73ba1698-bb1e-4adf-a457-2206eea490d6|M. A. Ferrag|2022|IEEE Access|Edge-IIoTset: A New Comprehensive Realistic Cyber Security Dataset of IoT and IIoT Applications
+7|w:87f5cf8f-d3b3-4644-be9b-99b3ec9bba39|M. A. Bilal|2026|Scientific Reports|Dataset-centric evaluation of federated intrusion detection models in IoT networks
+8|w:a82897c7-b284-4a65-9be3-abc88eb4af7d|M. Cantone|2024|IEEE Access|Machine Learning in Network Intrusion Detection: A Cross-Dataset Generalization Study
+9|w:92a1bef6-6ab6-4790-97cc-a99965579f02|A. Alghamdi|2026|Computers|Benchmarking and Cross-Dataset Evaluation of AI-Based IDS for Smart City IoT Networks
+10|w:a93c37da-aeaa-444a-9e7e-847ed4d687bc|K. K. Eren|2026|Electronics|Distributional Drift in IoT Intrusion Detection Systems: Implications for Cross-Dataset Generalisation
+11|w:d2e2f29b-3f10-4daf-bbbf-64c159d9f708|S. K. Hora|2026|IEEE Access|From Emulated IoT Device to Real-IoT Device Traffic: A Dataset-Centered Cross-Domain Validation Framework
+12|w:75ca7aff-9ef4-44e9-8f09-e3c3efbecc3b|M. Z. Hossain|2026|CCIS (Springer)|Assessing Generalisation Capability of Machine Learning Models for Intrusion Detection
+13|w:1acc71aa-171f-42ce-a069-088f34779a8b|R. Elangovan|2026|Future Internet|Cross-Dataset Temporal and Semantic Generalization of Intrusion Detection Models for the Future Internet
+14|w:2e3f9984-dc47-4bc6-8f55-1c4ab532a708|A. Alsaedi|2020|IEEE Access|TON_IoT Telemetry Dataset: A New Generation Dataset of IoT and IIoT for Data-Driven IDS
+15|w:b12c9f2f-d4f9-4252-8c08-7d40b892a2e3|A. Abbasi|2026|IoT (MDPI)|Protocol-Conditioned Feature Analysis, Multi-Dataset Intrusion Detection, and Context-Aware Alert Prioritization
+16|w:152ecb9b-e83b-4287-837e-f9eb83da52ed|A. Termanini|2026|Sensors|Intrusion Detection Datasets for IIoT and ICS: A Taxonomic Review with a Decision-Aid Scoring Rubric
+17|w:d72d05f3-55d5-4788-a7e0-914012a6dff3|R. Hameed|2026|Kashf J. Multidisciplinary Research|A Comprehensive Review of Intrusion Detection Systems Across Dataset Families
+18|w:e1e7ad42-d623-4ef9-ad78-ec3f41c3ae3f|N. Koroniotis|2019|Future Generation Computer Systems|Towards the development of realistic botnet dataset in the IoT for network forensic analytics: Bot-IoT dataset
+19|w:abdf7d33-71fd-4189-8873-eb355098edec|I. Sharafaldin|2018|ICISSP|Toward Generating a New Intrusion Detection Dataset and Intrusion Traffic Characterization (CICIDS2017)
+20|w:9504e446-7b31-4d30-b40f-81e73b2325a5|L. D'hooge|2020|J. Information Security and Applications|Inter-dataset generalization strength of supervised ML methods for intrusion detection

@@ -1,0 +1,11 @@
+#Q C12|software-defined networking edge fog hybrid signature anomaly intrusion detection framework IoT|10
+1|w:30f14974-30bf-4acf-a6c5-2ba6355e560f|A. Slimani|2026|Concurrency and Computation: Practice and Experience|AI-Driven Threat Detection: Synergizing Edge Honeypots and IDS in SDN-Enabled Edge Computing
+2|w:138c811c-8ba2-4676-b8fb-87546186a4be|Q. M. Shafi|2018|IEEE Access|Fog-Assisted SDN Controlled Framework for Enduring Anomaly Detection in an IoT Network
+3|w:dd2964d9-8cd7-4cb7-86f9-01411f92599b|M. A. Lawal|2020|Electronics|An Anomaly Mitigation Framework for IoT Using Fog Computing
+4|w:744276f1-5483-4a27-9f92-14c9c00f7ed3|O. Shpur|2026|IEEE TCSET|Hybrid Anomaly-Based Intrusion Detection System for SDN-Enabled IoT Networks
+5|w:682ba720-e1e0-4838-8f6c-434225bb4caa|M. Maddu|2025|J. Information Systems Engineering & Management|Integrated Intrusion Detection and Mitigation Framework for SDN-Based IIoT Networks
+6|w:7d4dec38-3be1-4ccb-b948-7a4dfd0a5a7f|M. Tawfik|2024|PLoS ONE|Optimized intrusion detection in IoT and fog computing using ensemble learning and advanced feature selection
+7|w:b3220d9c-dcb8-4934-9faf-aef251a268ff|M. Adorable|2026|IEEE CICN|Software-Defined and Virtualized IoT Intrusion Detection in Data Center: a Digital Twin Using 5G Edge Computing
+8|w:d4399c5f-a408-4583-b81e-b076451b758a|E. Gyamfi|2022|Sensors|Intrusion Detection in IoT Systems: A Review on Design Approaches Leveraging MEC, ML, and Datasets
+9|w:064b3fd8-028f-4be0-9d81-5a70bcf8f63f|M. Al Razib|2022|IEEE Access|Cyber Threats Detection in Smart Environments Using SDN-Enabled DNN-LSTM Hybrid Framework
+10|w:c15ad4d3-1d9e-4a53-bfec-8fd8308a9793|S. R. Mishra|2025|Technologies|SDN-Enabled IoT Security Frameworks: A Review of Existing Challenges

@@ -1,0 +1,11 @@
+#Q C13|data leakage evaluation pitfalls overestimated performance machine learning network intrusion detection benchmarks|10
+1|w:a5c565e1-bf84-4661-a32a-fed72743a029|U. S. Roy|2026|arXiv|Unmasking Shortcut Learning in IoT Intrusion Detection: A Forensic, Multi-Paradigm Evaluation
+2|w:0bd4b2fd-a8c1-4d32-8334-55bf09f6a308|O. Esanov|2026|RusAutoCon|The 99 Percent Accuracy Illusion: A Base-Rate-Aware and Cross-Dataset Re-Evaluation of ML Intrusion Detection
+3|w:1d0c0529-0501-4c57-adeb-b106ccf68fc0|A. U. Khan|2026|IEEE IAICT|Leakage-Aware IDS Evaluation under Unseen Attacks and Cross-Dataset Shift
+4|w:f220761d-b670-4413-b456-ac973e73e527|R. Flood|2024|IEEE EuroS&P|Bad Design Smells in Benchmark NIDS Datasets
+5|w:15a8fe12-5ca7-4e44-97d9-118e56b8d4a3|N. Lee|2026|Int. J. Information & Digital Security|ML for Network Intrusion Detection: An Analytical Review of Methods, Benchmark Datasets, and the Reported-vs-Operational Gap
+6|w:3b0af2bc-e7e0-4cba-a03d-fa9a71a633e2|Z. Ghausi|2026|SVCC (poster)|Poster: Rethinking Intrusion Detection Evaluation: The Impact of Cross-Scenario Leakage
+7|w:e096ad5f-96e0-4cc1-b4fd-69d57d28e042|A. El Mahdaouy|2026|arXiv|Deep Learning for Contextualized NetFlow-Based Network Intrusion Detection: Methods, Data, Evaluation and Deployment
+8|w:259b6b1a-4d4a-4149-a04e-141c767c515f|M. M. Galal|2026|arXiv|Provenance, Not Behaviour: A Serialisation Artifact in Edge-IIoTset and a Leakage-Free Benchmark
+9|w:8829d76e-51a7-4773-95e2-855e5199daa2|F. M. Dhaou|2026|IEEE Access|Correlation-Based Leakage Screening is Insufficient for IoT/IIoT Intrusion-Detection Benchmarks
+10|w:070e33d1-25a4-420d-8481-674e47bf491c|G. Apruzzese|2022|IEEE Trans. Network and Service Management|The Cross-Evaluation of Machine Learning-Based Network Intrusion Detection Systems

@@ -1,0 +1,16 @@
+#Q C7|lightweight intrusion detection resource-constrained IoT devices model compression knowledge distillation edge deployment|15
+1|w:dd86bd8e-4a16-4007-ad20-a3970a923e13|G. Wu|2026|IEEE Internet of Things Journal|Lightweight IoT Intrusion Detection via Curriculum Knowledge Distillation
+2|w:afd545d3-f62d-43b1-be56-0547fffe762b|R. Purushothaman|2026|ISAA (conference)|Lightweight Multi-Attack Intrusion Detection for Resource-Constrained IoT Using Security-Aware Model Distillation
+3|w:ed84c639-c5c8-4043-b26b-3c2c4f0c2c65|H. Benaddi|2025|CommNet|Lightweight Intrusion Detection in IoT via SHAP-Guided Feature Pruning and Knowledge-Distilled Kronecker Networks
+4|w:756271bc-8ab2-4648-8c12-3679e6481104|A. Bakiri|2026|PAIS (conference)|Lightweight AI for IoT Security: A Survey of IoT Threats, Model Compression, TinyML, FL, and Edge-Based IDS
+5|w:a85ce633-95a8-4189-8175-d227fea071ad|Z. Wang|2025|IEEE Internet of Things Journal|A Novel Lightweight IoT Intrusion Detection Model Based on Self-Knowledge Distillation
+6|w:51bfb2c1-3077-4311-bc0b-04894406404b|T. Wisanwanichthan|2025|Computers|A Lightweight IDS for IoT and UAV Using DNNs with Knowledge Distillation
+7|w:aaaadb65-d6de-457d-841b-f11620a2114f|K. Ma|2026|ICIoTML (conference)|LightKD: Lightweight Intrusion Detection for IoT via KD and Structured Pruning with Dynamic Quantization
+8|w:88a65e64-dfef-4f25-a947-922207aa2cd2|H. A. Zainel|2026|J. Al-Turath University College|Lightweight Federated IDS for Resource Constrained IoT Networks Using Edge-Assisted Learning
+9|w:5f234c7c-f146-4223-81fe-13cf002fd98e|M. Rezk|2026|IWCMC|FAT-KD: A Lightweight Federated Adversarial Knowledge Distillation Framework for Intrusion Detection in IoT
+10|w:96642717-ab4d-4854-b07e-6288a37df0b1|Y. Park|2026|arXiv|Reliable Federated TinyML Deployment for IoT Security
+11|w:56bdac62-e22f-44f9-9f4b-ea46a2df08a6|Z. Wang|2023|Expert Systems with Applications|A lightweight IoT intrusion detection model based on improved BERT-of-Theseus
+12|w:85ec7a52-1951-4e5a-8c69-71aa04b38470|Z. Cao|2025|IEEE Trans. Industrial Informatics|KD-BERT: A Lightweight Knowledge Distillation BERT for IoT Network Intrusion Detection
+13|w:c41d4f29-90ce-4cb1-82a9-95399dd92d08|K. Sangeetha|2026|ICSCSS (conference)|Knowledge-Distilled Multi-Model Intrusion Detection and Prevention System for IoT Networks
+14|w:edb0aeb3-d8ea-456d-842d-fc6e74213633|H. G. A. Umar|2025|J. Cloud Computing|Energy-efficient deep learning-based IDS for edge computing: a novel DNN-KDQ model
+15|w:6976a2fb-7a65-4bd8-9506-cb826c26cb04|P. K. Badhan|2026|Discover Sensors|Neuro-symbolic machine learning for lightweight and interpretable IoT edge intrusion detection

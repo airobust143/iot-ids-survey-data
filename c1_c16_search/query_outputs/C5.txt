@@ -1,0 +1,21 @@
+#Q C5|concept drift zero-day unknown attack detection IoT intrusion detection continual learning|20
+1|w:8245a9f9-2109-4be7-91d6-3f7b13b2577c|S. Fuhrman|2025|ACM/IEEE DAC|CND-IDS: Continual Novelty Detection for Intrusion Detection Systems
+2|w:1e63b4f5-8c48-40a2-8a80-8c532acdee3e|O. A. Wahab|2022|IEEE Internet of Things Journal|Intrusion Detection in the IoT Under Data and Concept Drifts: Online Deep Learning Approach
+3|w:5ef4977a-f69f-4924-aab6-3ca0b82ee437|M. Hossain|2026|ICT Express|A cross-dataset based zero-day IDS integrating siamese network and reinforcement learning
+4|w:01f18a53-5421-4666-9cc4-a0481b9f1a45|M. Soltani|2024|Cybersecurity|A multi-agent adaptive deep learning framework for online intrusion detection
+5|w:0a33d3fb-f811-4fcf-a404-12cadd4318ba|M. B. Bharath|2026|Discover Applied Sciences|Digital twin driven federated continual learning for zero day attack evolution in IoT networks
+6|w:346a42ae-d2ce-444b-9d4a-2e290aa02257|Y. K. Beshah|2024|Electronics|Drift Adaptive Online DDoS Attack Detection Framework for IoT System
+7|w:88e1dea3-6ef1-4b04-b53d-5a1ad8ede2ab|S. Fuhrman|2026|arXiv|ACORN-IDS: Adaptive Continual Novelty Detection for Intrusion Detection Systems
+8|w:0fff4707-49de-4c57-9de7-f165b26ce2bd|K. P. Dutta|2026|Proc. ICISET (conference)|Metaheuristic Optimization Algorithm for Zero-Day Intrusion Detection in Dynamic IoT Networks
+9|w:ceb715de-8882-490e-bf48-87e7280be86d|M. U. Rehman|2026|ICISSP|Incremental Federated Learning for Intrusion Detection in IoT Networks under Evolving Threat Landscape
+10|w:494aae41-71fc-4e2c-bdc2-fb8a175522db|A. Alhalangy|2026|Information|Drift-Aware Continual Generative Behavioral Detection for Zero-Day Cyberattacks
+11|w:7a33b8b4-d109-46ad-bd7d-ed8331c446c3|R. Chu|2026|IEEE Access|Concept Drift Analysis Based on Isolation Forest for Detecting Network Attack in IoT Scenarios
+12|w:2ea3190b-e070-4da5-a81f-1642f28f04b5|M. A. Obaidat|2026|Sensors|Hybrid Intrusion Detection System with Real-Time Concept Drift Detection for Enhanced IoT Security
+13|w:7218160f-d819-4d77-a209-ee3506846142|S. Saidane|2026|IEEE WCNC|DRIFT-CL: A Continual Learning Framework with Advanced Drift Detection for Intrusion Detection
+14|w:b5fd796f-42fd-4f26-8509-ae5290d990fc|R. Alfageer|2026|IEEE Access|A Multi-Stage Learning Framework for Detecting Known and Novel Attacks in the IoMT
+15|w:a8f6e0a8-dc50-484c-ba91-149a53e62f29|D. J. Kavoi|2026|SSRN|Deep Continual Learning Framework for Zero-Day Network Intrusion Detection Under Concept Drift
+16|w:8df4b925-5ef7-4345-9bee-7fbe9db760c6|S. Nayak|2026|AICCONF|ThreatFormer-IDS: Robust Transformer Intrusion Detection with Zero-Day Generalization
+17|w:a77f2a21-acf2-4203-abaa-209289175d9d|O. Delgado|2026|Applied Soft Computing|Continual learning for adaptive IoT network intrusion detection via domain-incremental learning methods
+18|w:108f5c0d-41ee-4bbd-b2f3-dc2f4d0a0e5d|J. Ying|2026|SSRN|METANOIA: A Lifelong Intrusion Detection and Investigation System for Mitigating Concept Drift
+19|w:e35d9d34-7c20-4e27-91e9-bca45ac5528a|N. Junar|2026|Frontiers in AI|Adaptive continual botnet detection with self-supervised prototypical networks and few-shot learning
+20|w:ce9993e7-34e1-4f7c-9036-6919525beafe|J. F. Cevallos Moreno|2024|Computers & Security|NERO: Neural algorithmic reasoning for zero-day attack detection in the IoT
