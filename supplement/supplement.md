@@ -13,9 +13,9 @@
 | IEEE Xplore and Scopus searches: complete screening, full-text grades of all 205 studies read in full, alternative counts | K |
 | Grading rule applied to Table 3, and sensitivity checks | J |
 
-Sections A and B, and the four known-item lookups made after drafting in Section D, list the sources that were chosen, or kept, after the claims they support had been drafted. In Tables 2 and 3 of the paper these sources are Garba et al. [21], Lo et al. [11], Elangovan et al. [43], Jin [38], Chizari et al. [44], de Oliveira et al. [45] and Cerasuolo et al. [41]. Gutiérrez-Portela et al. [39] and Hora et al. [40] did not support a claim already drafted, and the text was rewritten around them. D'hooge et al. [36] had already been found by C4 and cited in an earlier draft. The venue appraisal, the re-audit and the final pre-submission checks all came after the drafts, so the choice may favour confirming evidence.
+Sections A and B, and the four known-item lookups made after drafting in Section D, list the sources that were chosen, or kept, after the claims they support had been drafted. In Tables 2 and 3 of the paper these sources are Garba et al. [22], Lo et al. [12], Elangovan et al. [44], Jin [39], Chizari et al. [45], de Oliveira et al. [46] and Cerasuolo et al. [42]. Gutiérrez-Portela et al. [40] and Hora et al. [41] did not support a claim already drafted, and the text was rewritten around them. D'hooge et al. [37] had already been found by C4 and cited in an earlier draft. The venue appraisal, the re-audit and the final pre-submission checks all came after the drafts, so the choice may favour confirming evidence.
 
-Kateb et al. [46] (R01396), Patil and Deore [47] (R01514), Manuel M L et al. [48] (R01124) and Kumar et al. [49] (R01443) were also chosen after drafting, as examples from the 205 graded studies. Their grades are unchanged (R01124 not poor, the other three poor).
+Kateb et al. [47] (R01396), Patil and Deore [48] (R01514), Manuel M L et al. [49] (R01124) and Kumar et al. [50] (R01443) were also chosen after drafting, as examples from the 205 graded studies. Their grades are unchanged (R01124 not poor, the other three poor).
 
 ## Search queries and record flow
 
@@ -93,7 +93,7 @@ The re-run of C1 to C14 was made after the drafts were written. The first author
 
 | Code | Meaning |
 |---|---|
-| INC | Eligible, passed the venue appraisal and cited in the final paper or in an earlier version. Of these 45 records, 21 are in the final reference list of 56 and 24 are not, as `code_meaning` shows |
+| INC | Eligible, passed the venue appraisal and cited in the final paper or in an earlier version. Of these 45 records, 21 are in the final reference list of 57 and 24 are not, as `code_meaning` shows |
 | QA | Selected but removed at the venue appraisal or the re-audit, with the reason in `c1_c16_search/dropped_sources.csv` |
 | DUP | Duplicate of a record from an earlier query |
 | X1 | Not network traffic of IoT, IIoT or IoMT systems and not general NIDS work |
@@ -138,86 +138,88 @@ The transfer search used one query each in IEEE Xplore and Scopus, yielding 2,20
 | [7] | Reddy and Kumar 2026 | Front. Big Data | Q2 | Yes (A) |
 | [8] | Goldschmidt and Chudá 2025 | Comput. Secur. | Q1 |  |
 | [9] | Kenyon et al. 2020 | Comput. Secur. | Q1 |  |
-| [10] | Sarhan et al. 2022 | Mobile Netw. Appl. | Q1/Q2 | Yes (A) |
-| [11] | Lo et al. 2022 (E-GraphSAGE) | IEEE/IFIP NOMS | CORE B | Yes (A) |
-| [12] | Engelen et al. 2021 | IEEE S&P Workshops | Workshop | Yes (A) |
-| [13] | D'hooge et al. 2022 | DIMVA | CORE B | Yes (B) |
-| [14] | Apruzzese et al. 2023 (real attackers) | IEEE SaTML | New conference, not ranked by CORE | Yes (B) |
+| [10] | Chhetry et al. 2026 | Discov. Comput. | Q2 (SCImago 2025 best quartile) | Yes (B) |
+| [11] | Sarhan et al. 2022 | Mobile Netw. Appl. | Q1/Q2 | Yes (A) |
+| [12] | Lo et al. 2022 (E-GraphSAGE) | IEEE/IFIP NOMS | CORE B | Yes (A) |
+| [13] | Engelen et al. 2021 | IEEE S&P Workshops | Workshop | Yes (A) |
+| [14] | D'hooge et al. 2022 | DIMVA | CORE B | Yes (B) |
 | [15] | Liu et al. 2022 | IEEE CNS | Not ranked A* or A by CORE | Yes (B) |
-| [16] | Saheed et al. 2022 | Alexandria Eng. J. | Q1 |  |
-| [17] | Ullah and Mahmoud 2021 | IEEE Access | Q1 (SJR) |  |
-| [18] | Mehavilla et al. 2026 | Artif. Intell. Rev. | Q1 |  |
-| [19] | Meidan et al. 2018 (N-BaIoT) | IEEE Pervasive Comput. | Q1 (SJR); original dataset paper |  |
-| [20] | Mirsky et al. 2018 (Kitsune) | NDSS | CORE A*; seminal |  |
-| [21] | Garba et al. 2024 | Comput. Commun. | Q1 |  |
-| [22] | Nguyen et al. 2019 (DIoT) | IEEE ICDCS | CORE A |  |
-| [23] | Ferrag et al. 2024 (SecurityBERT) | IEEE Access | Q1 (SJR) |  |
-| [24] | Koroniotis et al. 2019 (Bot-IoT) | Future Gener. Comput. Syst. | Q1; original dataset paper |  |
-| [25] | Ferrag et al. 2022 (Edge-IIoTset) | IEEE Access | Q1 (SJR); original dataset paper |  |
-| [26] | Neto et al. 2023 (CICIoT2023) | Sensors | Q1 (SCImago 2025 best quartile); recorded as Q2 at appraisal | No (see A) |
-| [27] | Flood et al. 2024 | IEEE EuroS&P | Flagship IEEE security symposium |  |
-| [28] | Jacobs et al. 2022 | ACM CCS | CORE A* |  |
-| [29] | Dhaou 2026 | IEEE Access | Q1 (SJR) |  |
-| [30] | Kim et al. 2022 | AAAI | CORE A* |  |
-| [31] | Pendlebury et al. 2019 (TESSERACT) | USENIX Security | CORE A* |  |
-| [32] | Rodríguez et al. 2026 | Internet of Things | Q1 |  |
-| [33] | Bilal et al. 2026 | Sci. Rep. | Q1 |  |
-| [34] | Cantone et al. 2024 | IEEE Access | Q1 (SJR) |  |
-| [35] | Layeghy and Portmann 2023 | Comput. Electr. Eng. | Q1 |  |
-| [36] | D'hooge et al. 2020 | J. Inf. Secur. Appl. | Q1 (SJR) |  |
-| [37] | Ha Thanh 2026 | PLOS ONE | Q1 (SJR); JCR Q2 |  |
-| [38] | Jin 2026 | Sensors | Q1 (SCImago 2025 best quartile); recorded as Q2 at appraisal | No (see A) |
-| [39] | Gutiérrez-Portela et al. 2023 | IEEE Access | Q1 (SJR) |  |
-| [40] | Hora et al. 2026 | IEEE Access | Q1 (SJR) |  |
-| [41] | Cerasuolo et al. 2025 | Eng. Appl. Artif. Intell. | Q1 |  |
-| [42] | Ismail et al. 2025 | IEEE Access | Q1 (SJR) |  |
-| [43] | Elangovan et al. 2026 | Future Internet | Q1 (SCImago 2025 best quartile); recorded as Q2 at appraisal | No (see A) |
-| [44] | Chizari et al. 2026 | Sensors | Q1 (SCImago 2025 best quartile); recorded as Q2 at appraisal | No (see B) |
-| [45] | de Oliveira et al. 2025 | IEEE Access | Q1 (SJR) |  |
-| [46] | Kateb et al. 2026 | Computers | Q1 (SCImago 2025) |  |
-| [47] | Patil and Deore 2027 | Comput. Electr. Eng. | Q1 (SCImago 2025) |  |
-| [48] | Manuel M L et al. 2026 | Comput. Electr. Eng. | Q1 (SCImago 2025) |  |
-| [49] | Kumar et al. 2026 | Future Internet | Q1 (SCImago 2025) |  |
-| [50] | Landauer et al. 2022 | ACM TOPS | Q1 (SJR) |  |
-| [51] | Zhang et al. 2022 | IEEE/ACM Trans. Netw. | Q1 |  |
-| [52] | Vitorino et al. 2023 | Comput. Secur. | Q1 |  |
-| [53] | Rey et al. 2022 | Comput. Netw. | Q1 |  |
-| [54] | Warnecke et al. 2020 | IEEE EuroS&P | Flagship IEEE security symposium |  |
-| [55] | Umar et al. 2025 | J. Cloud Comput. | Q1 (SJR) |  |
-| [56] | Erol and Demirci 2027 (SentineLLM) | Expert Syst. Appl. | Q1 |  |
+| [16] | Apruzzese et al. 2023 (real attackers) | IEEE SaTML | New conference, not ranked by CORE | Yes (B) |
+| [17] | Saheed et al. 2022 | Alexandria Eng. J. | Q1 |  |
+| [18] | Ullah and Mahmoud 2021 | IEEE Access | Q1 (SJR) |  |
+| [19] | Mehavilla et al. 2026 | Artif. Intell. Rev. | Q1 |  |
+| [20] | Meidan et al. 2018 (N-BaIoT) | IEEE Pervasive Comput. | Q1 (SJR); original dataset paper |  |
+| [21] | Mirsky et al. 2018 (Kitsune) | NDSS | CORE A*; seminal |  |
+| [22] | Garba et al. 2024 | Comput. Commun. | Q1 |  |
+| [23] | Nguyen et al. 2019 (DIoT) | IEEE ICDCS | CORE A |  |
+| [24] | Ferrag et al. 2024 (SecurityBERT) | IEEE Access | Q1 (SJR) |  |
+| [25] | Koroniotis et al. 2019 (Bot-IoT) | Future Gener. Comput. Syst. | Q1; original dataset paper |  |
+| [26] | Ferrag et al. 2022 (Edge-IIoTset) | IEEE Access | Q1 (SJR); original dataset paper |  |
+| [27] | Neto et al. 2023 (CICIoT2023) | Sensors | Q1 (SCImago 2025 best quartile); recorded as Q2 at appraisal | No (see A) |
+| [28] | Flood et al. 2024 | IEEE EuroS&P | Flagship IEEE security symposium |  |
+| [29] | Jacobs et al. 2022 | ACM CCS | CORE A* |  |
+| [30] | Dhaou 2026 | IEEE Access | Q1 (SJR) |  |
+| [31] | Kim et al. 2022 | AAAI | CORE A* |  |
+| [32] | Pendlebury et al. 2019 (TESSERACT) | USENIX Security | CORE A* |  |
+| [33] | Rodríguez et al. 2026 | Internet of Things | Q1 |  |
+| [34] | Bilal et al. 2026 | Sci. Rep. | Q1 |  |
+| [35] | Cantone et al. 2024 | IEEE Access | Q1 (SJR) |  |
+| [36] | Layeghy and Portmann 2023 | Comput. Electr. Eng. | Q1 |  |
+| [37] | D'hooge et al. 2020 | J. Inf. Secur. Appl. | Q1 (SJR) |  |
+| [38] | Ha Thanh 2026 | PLOS ONE | Q1 (SJR); JCR Q2 |  |
+| [39] | Jin 2026 | Sensors | Q1 (SCImago 2025 best quartile); recorded as Q2 at appraisal | No (see A) |
+| [40] | Gutiérrez-Portela et al. 2023 | IEEE Access | Q1 (SJR) |  |
+| [41] | Hora et al. 2026 | IEEE Access | Q1 (SJR) |  |
+| [42] | Cerasuolo et al. 2025 | Eng. Appl. Artif. Intell. | Q1 |  |
+| [43] | Ismail et al. 2025 | IEEE Access | Q1 (SJR) |  |
+| [44] | Elangovan et al. 2026 | Future Internet | Q1 (SCImago 2025 best quartile); recorded as Q2 at appraisal | No (see A) |
+| [45] | Chizari et al. 2026 | Sensors | Q1 (SCImago 2025 best quartile); recorded as Q2 at appraisal | No (see B) |
+| [46] | de Oliveira et al. 2025 | IEEE Access | Q1 (SJR) |  |
+| [47] | Kateb et al. 2026 | Computers | Q1 (SCImago 2025) |  |
+| [48] | Patil and Deore 2027 | Comput. Electr. Eng. | Q1 (SCImago 2025) |  |
+| [49] | Manuel M L et al. 2026 | Comput. Electr. Eng. | Q1 (SCImago 2025) |  |
+| [50] | Kumar et al. 2026 | Future Internet | Q1 (SCImago 2025) |  |
+| [51] | Landauer et al. 2022 | ACM TOPS | Q1 (SJR) |  |
+| [52] | Zhang et al. 2022 | IEEE/ACM Trans. Netw. | Q1 |  |
+| [53] | Vitorino et al. 2023 | Comput. Secur. | Q1 |  |
+| [54] | Rey et al. 2022 | Comput. Netw. | Q1 |  |
+| [55] | Warnecke et al. 2020 | IEEE EuroS&P | Flagship IEEE security symposium |  |
+| [56] | Umar et al. 2025 | J. Cloud Comput. | Q1 (SJR) |  |
+| [57] | Erol and Demirci 2027 (SentineLLM) | Expert Syst. Appl. | Q1 |  |
 
-The seven exceptions are Reddy and Kumar [7], Sarhan et al. [10], Lo et al. [11], Engelen et al. [12], D'hooge et al. [13], Apruzzese et al. [14] and Liu et al. [15]. Five more sources in Sensors and Future Internet ([2], [43], [38], [44], [26]) were recorded as Q2 at the appraisal and treated as exceptions then. By the best SCImago 2025 quartile they are Q1, so they now meet the rule. Front. Big Data and Mobile Netw. Appl. were not re-checked against SCImago 2025, so Reddy and Kumar and Sarhan et al. stay listed as exceptions. Sources chosen or kept after drafting stay listed as such, whatever their tier.
+The eight exceptions are Reddy and Kumar [7], Chhetry et al. [10], Sarhan et al. [11], Lo et al. [12], Engelen et al. [13], D'hooge et al. [14], Liu et al. [15] and Apruzzese et al. [16]. Five more sources in Sensors and Future Internet ([2], [44], [39], [45], [27]) were recorded as Q2 at the appraisal and treated as exceptions then. By the best SCImago 2025 quartile they are Q1, so they now meet the rule. Front. Big Data and Mobile Netw. Appl. were not re-checked against SCImago 2025, so Reddy and Kumar and Sarhan et al. stay listed as exceptions. Sources chosen or kept after drafting stay listed as such, whatever their tier.
 
 ## A. Sources kept under a recorded exception to the venue rule (8)
 
-Each source was below the venue rule at the time, and was kept at the venue appraisal for the reason given. The tiers below are those recorded then. Four of the sources ([2], [43], [38], [26]) now meet the rule (see the venue table). All eight were found by the documented search, not chosen to fit a claim, but the decision to keep each was taken with its claims already written.
+Each source was below the venue rule at the time, and was kept at the venue appraisal for the reason given. The tiers below are those recorded then. Four of the sources ([2], [44], [39], [27]) now meet the rule (see the venue table). All eight were found by the documented search, not chosen to fit a claim, but the decision to keep each was taken with its claims already written.
 
 | Ref | Source | Venue | Recorded reason | Claims it supports in the paper |
 |---|---|---|---|---|
 | [2] | Rafique et al. 2024 | Sensors (Q2) | Prior review the paper must position itself against | Abstract and §1: the share of tabulated IoT detectors that report accuracy above 99% |
 | [7] | Reddy and Kumar 2026 | Front. Big Data (Q2) | Closest prior review | §1: positioning against the nearest dataset-centric review |
-| [11] | Lo et al. 2022, E-GraphSAGE | IEEE/IFIP NOMS (CORE B) | Seminal, representative GNN detector | §3 and Table 2, GNN row |
-| [10] | Sarhan et al. 2022 | Mobile Netw. Appl. (Q1/Q2) | Defines the NetFlow feature set used by the NF-* datasets | §4.2: benchmarks built with different flow exporters; §6: exporter naming |
-| [26] | Neto et al. 2023 | Sensors (Q2) | Original paper of the CICIoT2023 benchmark | §3: CICIoT2023 description and baseline F1 |
-| [12] | Engelen et al. 2021 | IEEE S&P Workshops | Seminal audit of CICIDS2017, and no Q1 source reports the same correction | §4.1: over 25% of CICIDS2017 flows were artefacts; §5: dataset audits |
-| [43] | Elangovan et al. 2026 | Future Internet (Q2) | Only peer-reviewed forward-in-time IoT evaluation in the corpus | §4.2 and Table 3: a 0.20 to 0.27 macro-F1 drop from 2017 enterprise traffic to 2023 and 2024 IoT traffic |
-| [38] | Jin 2026 | Sensors (Q2) | Counter-evidence kept so that the review stays balanced | §4.2 and Table 3: adaptation from IP to BLE traffic near chance under leave-one-capture-out testing |
+| [12] | Lo et al. 2022, E-GraphSAGE | IEEE/IFIP NOMS (CORE B) | Seminal, representative GNN detector | §3 and Table 2, GNN row |
+| [11] | Sarhan et al. 2022 | Mobile Netw. Appl. (Q1/Q2) | Defines the NetFlow feature set used by the NF-* datasets | §4.2: benchmarks built with different flow exporters; Table 4: exporter naming |
+| [27] | Neto et al. 2023 | Sensors (Q2) | Original paper of the CICIoT2023 benchmark | §3: CICIoT2023 description and baseline F1 |
+| [13] | Engelen et al. 2021 | IEEE S&P Workshops | Seminal audit of CICIDS2017, and no Q1 source reports the same correction | §4.1: over 25% of CICIDS2017 flows were artefacts; §5: dataset audits |
+| [44] | Elangovan et al. 2026 | Future Internet (Q2) | Only peer-reviewed forward-in-time IoT evaluation in the corpus | §4.2 and Table 3: a 0.20 to 0.27 macro-F1 drop from 2017 enterprise traffic to 2023 and 2024 IoT traffic |
+| [39] | Jin 2026 | Sensors (Q2) | Counter-evidence kept so that the review stays balanced | §4.2 and Table 3: adaptation from IP to BLE traffic near chance under leave-one-capture-out testing |
 
-## B. Studies added after drafting, outside the documented search (9)
+## B. Studies added after drafting, outside the documented search (10)
 
-All nine were suggested by a supervisor, who is not an author of the paper, during pre-submission review, and were checked before being cited. The last five were added in the final pre-submission checks.
+The first nine were suggested by a supervisor, who is not an author of the paper, during pre-submission review, and were checked before being cited. The last five of the nine were added in the final pre-submission checks. The tenth, Chhetry et al. [10], was found by a web search during a pre-submission check.
 
 | Ref | Source | Venue | Claim it supports in the paper | Check |
 |---|---|---|---|---|
-| [31] | Pendlebury et al. 2019, TESSERACT | Proc. 28th USENIX Security Symp. (CORE A*) | §4.2, first sentence: time-consistent splits and realistic class ratios cut reported Android malware performance by up to 50% | Full text |
-| [13] | D'hooge et al. 2022 | Proc. DIMVA, LNCS 13358 (CORE B; below the rule) | §4.1: the destination port alone classified flows in ten general NIDS datasets with 70% to 100% accuracy on class-balanced test sets | Full text |
-| [30] | Kim et al. 2022 | Proc. AAAI 36(7), pp. 7194–7201 (CORE A*) | §4.1, last sentence (marked as outside scope): on SWaT and WADI, point-adjusted scoring can make a random anomaly score look state of the art | Publisher abstract and the arXiv full text (datasets SWaT, WADI, SMD, MSL, SMAP) |
-| [44] | Chizari et al. 2026 | Sensors 26(11), 3610 (recorded as Q2; Q1 by best SCImago 2025 quartile) | §4.2 and Table 3: from CIC-IDS2017, UNSW-NB15 or source pairs to Edge-IIoTset, source-only macro-F1 was 0.50 to 0.56. With 1:10 labelled target flows, adaptation closed 63% to 93% of the gap to a target-trained model, but did not always beat training on the same target labels alone. Kept as evidence that runs against the paper's transfer conclusion | Full text (MDPI). Removal of identifier fields is not stated in the text consulted, so the split cell in Table 3 gives "–" for identifiers |
-| [28] | Jacobs et al. 2022 | ACM CCS (CORE A*) | §4.1: a CICIDS2017 detector with F1 of 0.999 relied on IP time-to-live values, and on campus traffic it found no denial-of-service flows | Full text |
-| [14] | Apruzzese et al. 2023 | IEEE SaTML (not ranked by CORE; below the rule) | §4.4: real attackers mostly use cheap tactics rather than gradient computations. Kept as the only peer-reviewed source in the corpus with evidence from practitioners on attacker behaviour | Full text |
+| [32] | Pendlebury et al. 2019, TESSERACT | Proc. 28th USENIX Security Symp. (CORE A*) | §4.2, first sentence: time-consistent splits and realistic class ratios cut reported Android malware performance by up to 50% | Full text |
+| [14] | D'hooge et al. 2022 | Proc. DIMVA, LNCS 13358 (CORE B; below the rule) | §4.1: the destination port alone classified flows in ten general NIDS datasets with 70% to 100% accuracy on class-balanced test sets | Full text |
+| [31] | Kim et al. 2022 | Proc. AAAI 36(7), pp. 7194–7201 (CORE A*) | §4.1, last sentence (marked as outside scope): on SWaT and WADI, point-adjusted scoring can make a random anomaly score look state of the art | Publisher abstract and the arXiv full text (datasets SWaT, WADI, SMD, MSL, SMAP) |
+| [45] | Chizari et al. 2026 | Sensors 26(11), 3610 (recorded as Q2; Q1 by best SCImago 2025 quartile) | §4.2 and Table 3: from CIC-IDS2017, UNSW-NB15 or source pairs to Edge-IIoTset, source-only macro-F1 was 0.50 to 0.56. With 1:10 labelled target flows, adaptation closed 63% to 93% of the gap to a target-trained model, but did not always beat training on the same target labels alone. Kept as evidence that runs against the paper's transfer conclusion | Full text (MDPI). Removal of identifier fields is not stated in the text consulted, so the split cell in Table 3 gives "–" for identifiers |
+| [29] | Jacobs et al. 2022 | ACM CCS (CORE A*) | §4.1: a CICIDS2017 detector with F1 of 0.999 relied on IP time-to-live values, and on campus traffic it found no denial-of-service flows | Full text |
+| [16] | Apruzzese et al. 2023 | IEEE SaTML (not ranked by CORE; below the rule) | §4.4: real attackers mostly use cheap tactics rather than gradient computations. Kept as the only peer-reviewed source in the corpus with evidence from practitioners on attacker behaviour | Full text |
 | [8] | Goldschmidt and Chudá 2025 | Comput. Secur. (Q1) | §1: a survey of 89 network intrusion datasets lists mislabelling, class imbalance, missing train-test splits and inconsistent feature sets among their limitations | Full text |
 | [15] | Liu et al. 2022 | IEEE CNS, pp. 254–262 (not ranked A* or A by CORE; below the rule) | §4.1: an audit found errors in attack orchestration, feature generation and labelling in CIC-IDS-2017 and CSE-CIC-IDS-2018. Kept because the pre-submission review named it and it is the only peer-reviewed audit of CSE-CIC-IDS-2018 labelling in the corpus | Full text, obtained by us |
 | [9] | Kenyon et al. 2020 | Comput. Secur. 99, 102022 (Q1) | §1: an earlier dataset survey, cited for positioning. It finds that public datasets age quickly and that older ones are often heavily filtered and anonymised, with unrealistic event distributions | Full text, obtained by us |
+| [10] | Chhetry et al. 2026 | Discov. Comput. 29, 1025 (Q2, SCImago 2025 best quartile; below the rule) | §1 and Table 1: the closest prior survey. It covers 168 studies and 13 datasets, runs its own cross-dataset transfer and metadata-leakage tests, and recommends chronological splits, leave-one-domain-out tests and leakage audits. It does not grade the reviewed studies by transfer or re-weight results to a stated attack prevalence. Kept because the paper must position itself against it | Publisher's web page, consulted for these points |
 
 ## C. Check of the 37 sources removed by the venue or date rule
 
@@ -262,30 +264,30 @@ Nine of these sources were removed as Q2 under an earlier version of the venue r
 
 ## D. Cited sources from the documented stream found by hand (14)
 
-Of the 37 cited sources from the documented stream, 23 came from the logged queries (20 from C1 to C14, 3 from C15 and C16). Ismail et al. [42] was returned by both searches (C4 and C17). It is listed in Section I and is not counted in the 37. The other 14 were found by hand, 10 by known-item web lookups (W1 to W24) and 4 by known-item lookups made after the claims were drafted.
+Of the 37 cited sources from the documented stream, 23 came from the logged queries (20 from C1 to C14, 3 from C15 and C16). Ismail et al. [43] was returned by both searches (C4 and C17). It is listed in Section I and is not counted in the 37. The other 14 were found by hand, 10 by known-item web lookups (W1 to W24) and 4 by known-item lookups made after the claims were drafted.
 
 | Ref | Source | How found | Claims in the paper |
 |---|---|---|---|
 | [3] | Sommer and Paxson 2010 | Web, W18 | §1 critique; §4.3: a very small FPR can make a NIDS unusable |
 | [4] | Arp et al. 2022 | Web, W10 | §1 and §4.1: pitfall rates; §4.3: per-class reporting |
-| [12] | Engelen et al. 2021 | Web, W15 | §4.1: CICIDS2017 artefacts; §5 |
-| [10] | Sarhan et al. 2022 | Web, W11 | §3, §4.2 and §6: benchmarks use different flow exporters |
-| [35] | Layeghy and Portmann 2023 | Web, W11 group | §4.2 and Table 3 |
-| [20] | Mirsky et al. 2018 (Kitsune) | Web, W12 | §3 and Table 2, unsupervised row |
-| [19] | Meidan et al. 2018 (N-BaIoT) | Web, W12 | §3 and Table 2, unsupervised row |
-| [22] | Nguyen et al. 2019 (DIoT) | Web, W14 | Table 2, federated row; §4.2: the clearest field test |
-| [23] | Ferrag et al. 2024 (SecurityBERT) | Web, W9 | §3 and Table 2, transformer row |
-| [26] | Neto et al. 2023 (CICIoT2023) | Web, W3 | §3: CICIoT2023 description |
+| [13] | Engelen et al. 2021 | Web, W15 | §4.1: CICIDS2017 artefacts; §5 |
+| [11] | Sarhan et al. 2022 | Web, W11 | §4.2 and Table 4: benchmarks use different flow exporters |
+| [36] | Layeghy and Portmann 2023 | Web, W11 group | §4.2 and Table 3 |
+| [21] | Mirsky et al. 2018 (Kitsune) | Web, W12 | §3 and Table 2, unsupervised row |
+| [20] | Meidan et al. 2018 (N-BaIoT) | Web, W12 | §3 and Table 2, unsupervised row |
+| [23] | Nguyen et al. 2019 (DIoT) | Web, W14 | Table 2, federated row; §4.2: the clearest field test |
+| [24] | Ferrag et al. 2024 (SecurityBERT) | Web, W9 | §3 and Table 2, transformer row |
+| [27] | Neto et al. 2023 (CICIoT2023) | Web, W3 | §3: CICIoT2023 description |
 | [6] | Axelsson 2000 | Known-item lookup after drafting | §1 and §4.3: base-rate fallacy; Fig. 2 |
-| [54] | Warnecke et al. 2020 | Known-item lookup after drafting | §3 and §4.4: explanation methods differ in accuracy and stability |
-| [21] | Garba et al. 2024 | Known-item lookup after drafting | §3 and Table 2, hybrid and SDN row |
+| [55] | Warnecke et al. 2020 | Known-item lookup after drafting | §3 and §4.4: explanation methods differ in accuracy and stability |
+| [22] | Garba et al. 2024 | Known-item lookup after drafting | §3 and Table 2, hybrid and SDN row |
 | [1] | Khraisat and Alazab 2021 | Known-item lookup after drafting | §1, first sentence |
 
 **Main claims that rest only on hand-found sources.**
-1. The base-rate argument as a citation (§1, §4.3) rests on Axelsson [6] and Sommer and Paxson [3]. The arithmetic in §4.3 and Fig. 2 holds independently of any source, and the inverted class ratio of Bot-IoT comes from its original paper [24].
-2. The claim that IoT benchmarks were built with different flow exporters, and the Table 4 practice of naming the exporter (§4.2, §6), rest on Sarhan et al. [10].
-3. The only field evidence (§4.2) is DIoT [22], which raised no false alarms in one home over a week, with detection measured in the lab.
-4. The claim that explanation methods differ widely in accuracy and stability (§3, §4.4) and the Table 4 practice of testing explanation fidelity, rest on Warnecke et al. [54].
+1. The base-rate argument as a citation (§1, §4.3) rests on Axelsson [6] and Sommer and Paxson [3]. The arithmetic in §4.3 and Fig. 2 holds independently of any source, and the inverted class ratio of Bot-IoT comes from its original paper [25].
+2. The claim that IoT benchmarks were built with different flow exporters, and the Table 4 practice of naming the exporter (§4.2), rest on Sarhan et al. [11].
+3. The only field evidence (§4.2) is DIoT [23], which raised no false alarms in one home over a week, with detection measured in the lab.
+4. The claim that explanation methods differ widely in accuracy and stability (§3, §4.4) and the Table 4 practice of testing explanation fidelity, rest on Warnecke et al. [55].
 
 All other main claims also rest on at least one source from the logged queries.
 
@@ -293,7 +295,7 @@ All other main claims also rest on at least one source from the logged queries.
 
 | Ref | Source | How found | Change |
 |---|---|---|---|
-| [36] | D'hooge et al. 2020, J. Inf. Secur. Appl. 54, 102564 (Q1) | C4, rank 20. It is coded INC (eligible, passed the venue appraisal) in `records_log.csv`, so it was already one of the 64 sources | Added to Table 3 (general NIDS group) and §4.2. Models were trained on CIC-IDS2017 or CSE-CIC-IDS2018 (DoS and botnet classes) and tested on the other without retraining, after source and destination IP addresses were removed. Results were near-perfect within each dataset, but balanced accuracy across them was mostly 50% to 80%, with a best of 90% (linear SVM). It had been left out of the paper because Cantone et al. [34] covered the same dataset pair. |
+| [37] | D'hooge et al. 2020, J. Inf. Secur. Appl. 54, 102564 (Q1) | C4, rank 20. It is coded INC (eligible, passed the venue appraisal) in `records_log.csv`, so it was already one of the 64 sources | Added to Table 3 (general NIDS group) and §4.2. Models were trained on CIC-IDS2017 or CSE-CIC-IDS2018 (DoS and botnet classes) and tested on the other without retraining, after source and destination IP addresses were removed. Results were near-perfect within each dataset, but balanced accuracy across them was mostly 50% to 80%, with a best of 90% (linear SVM). It had been left out of the paper because Cantone et al. [35] covered the same dataset pair. |
 
 ## F. Studies found after drafting and excluded
 
@@ -308,7 +310,7 @@ A suggested preprint (arXiv 2608.15761) was not added, because the paper cites o
 
 **Question.** Did leaving these records uncited hide counter-evidence on transfer, leakage or field results?
 
-**First coding.** Each record already had a reason in `records_log.csv` and a one-line note. For 97 records (coded NS-R) the reason was that a cited source already supports the point, and for 10 (coded NS-W) that the evidence is weaker. All 107 were coded by evidence type and direction from the title and that note, and the abstract was read for the 6 records that touch cross-dataset transfer. Only 30 of the 97 NS-R notes name a source that is still in the final reference list of 56, so the notes record the reason at the time.
+**First coding.** Each record already had a reason in `records_log.csv` and a one-line note. For 97 records (coded NS-R) the reason was that a cited source already supports the point, and for 10 (coded NS-W) that the evidence is weaker. All 107 were coded by evidence type and direction from the title and that note, and the abstract was read for the 6 records that touch cross-dataset transfer. Only 30 of the 97 NS-R notes name a source that is still in the final reference list of 57, so the notes record the reason at the time.
 
 **Transfer check.** All 107 were then checked against the question used for C17 and C18, which asks whether the study trains on one environment and tests on another, and with what result (§4.2).
 
@@ -324,8 +326,8 @@ A suggested preprint (arXiv 2608.15761) was not added, because the paper cites o
 
 | No. | C17/C18 ID | Source | Outcome |
 |---|---|---|---|
-| 28 | R00153 | Gutiérrez-Portela et al. 2023, IEEE Access | Include. Read in full and added to Table 3 as [39] (Section I). Contradicts in part, because IDSAI-trained models kept 89.7% to over 94% accuracy on Bot-IoT |
-| 31 | R00016 | Hora et al. 2026, IEEE Access | Include. Read in full and added to Table 3 as [40] (Section I). Results only after fine-tuning on labelled target flows |
+| 28 | R00153 | Gutiérrez-Portela et al. 2023, IEEE Access | Include. Read in full and added to Table 3 as [40] (Section I). Contradicts in part, because IDSAI-trained models kept 89.7% to over 94% accuracy on Bot-IoT |
+| 31 | R00016 | Hora et al. 2026, IEEE Access | Include. Read in full and added to Table 3 as [41] (Section I). Results only after fine-tuning on labelled target flows |
 | 29 | R01523 | Alghamdi et al. 2026, Computers | Passed the venue filter, read in full and graded poor. It is one of the 45 poor of 61 (Section K). The first coding wrongly recorded its venue as below the rule |
 | 34 | R01581 | Hossain et al. 2026, ICT Express | Read in full, but not a cross-environment test. The study merges CICIoT2023 and CIC-BCCC-NRC-TabularIoT-2024 and withholds attack classes for testing, so its 99.07% on unseen attacks is for held-out classes within merged data. The arXiv preprint (2609.26115) has no journal header and calls itself a thesis. The published version is in ICT Express (doi 10.1016/j.icte.2026.05.001), and Section K gives the table numbers in both |
 | 71 | R00049 | Fares et al. 2025, IEEE Open J. Commun. Soc. | Read in full. Results come only after fine-tuning on each target (n/a) |
@@ -376,7 +378,7 @@ Of the 93 records checked from the abstract, 79 describe no test on another data
 
 **Result.** None of the 107 is an uncounted transfer test that would change the main count of 45 poor among 61 decidable studies. The one IoT cross-dataset study left ungraded (no. 30) was removed by the venue rule, and its abstract reports degradation. None reports a field deployment.
 
-**Consequence for the paper.** The result is recorded only here. Table 3 gains [39] and [40]. §4.2 and §8 report that two IoT-to-IoT studies, both reporting only accuracy, found little loss.
+**Consequence for the paper.** The result is recorded only here. Table 3 gains [40] and [41]. §4.2 reports two IoT-to-IoT studies ([40] and [43]) as indeterminate, because both report only accuracy.
 
 ## H. IEEE Xplore and Scopus searches, C17 and C18
 
@@ -403,11 +405,11 @@ Of the 93 records checked from the abstract, 79 describe no test on another data
 
 | ID | Year | Source (first words of title) | Venue | Code | Outcome |
 |---|---|---|---|---|---|
-| S8 | 2025 | A big data framework for scalable and cross-dataset capable ML in NIDS (de Oliveira et al.) | IEEE Access | XD-degraded | Read in full and added to Table 3 as [45] (Section I) |
-| I16 | 2026 | From emulated IoT device to real-IoT device traffic (Hora et al.) | IEEE Access | XD-finetuned-only | Read in full and added to Table 3 as [40] (Section I) |
-| I2 | 2025 | Intrusion detection in IoT and IIoT: comparing lightweight ML techniques (Ismail et al.) | IEEE Access | XD-claims-transfer | Read in full and added to Table 3 as [42] (Section I) |
+| S8 | 2025 | A big data framework for scalable and cross-dataset capable ML in NIDS (de Oliveira et al.) | IEEE Access | XD-degraded | Read in full and added to Table 3 as [46] (Section I) |
+| I16 | 2026 | From emulated IoT device to real-IoT device traffic (Hora et al.) | IEEE Access | XD-finetuned-only | Read in full and added to Table 3 as [41] (Section I) |
+| I2 | 2025 | Intrusion detection in IoT and IIoT: comparing lightweight ML techniques (Ismail et al.) | IEEE Access | XD-claims-transfer | Read in full and added to Table 3 as [43] (Section I) |
 | S45 | 2026 | A lightweight depthwise CNN with efficient attention optimized by Chinese Pangolin algorithm | Int. J. Intell. Eng. Syst. | XD-claims-transfer | Not cited, because the full text was not read and the venue is below the rule. The abstract reports 98.87% on ToN-IoT for a model trained on CICIoMT2024 with frozen weights |
-| S1 | 2025 | Adaptable, incremental, and explainable NIDS for IoT (Cerasuolo et al.) | Eng. Appl. Artif. Intell. | XD-degraded | Read in full and added to Table 3 as [41] (Section I) |
+| S1 | 2025 | Adaptable, incremental, and explainable NIDS for IoT (Cerasuolo et al.) | Eng. Appl. Artif. Intell. | XD-degraded | Read in full and added to Table 3 as [42] (Section I) |
 | I26 | 2026 | Time-aware multi-entity graphs for IoT anomaly detection | APCT 2026 | XD-degraded | Not cited, venue below the rule. The abstract claims that graph models reduce the cross-dataset drop between CICIoT2023 and Edge-IIoTset. §4.2 mentions it as an index record |
 | I8 | 2025 | Cross-dataset evaluation of lightweight one-class anomaly detectors for IoT networks | ICCIT 2025 | XD-degraded | Not cited, venue below the rule |
 | I13 | 2026 | Cross-dataset evaluation of 1D-CNN and LSTM architectures | IEEE TENSYMP 2026 | XD-degraded | Not cited, venue below the rule |
@@ -423,51 +425,53 @@ Of the 93 records checked from the abstract, 79 describe no test on another data
 
 | Ref | Source | Found by | What the full text shows | Appraisal notes |
 |---|---|---|---|---|
-| [39] | Gutiérrez-Portela et al. 2023, IEEE Access 11, 70542–70559 | Section G, record 28 | The study builds a new testbed dataset, IDSAI, with 1 million samples (500,000 benign, 10 intrusion types with 50,000 each) and 19 features. IP addresses and ports are deleted. Within IDSAI, an 80:20 hold-out gave about 94% binary accuracy (92% multiclass). In scenario 3, models trained on IDSAI and tested on Bot-IoT traffic re-extracted to the same 19 features kept 89.74% (extra trees) to over 94% (XGBoost) binary accuracy | Contradicts the paper's transfer conclusion in part, so it was added. Only accuracy is reported. The attack classes of the two datasets differ, so labels were reduced to binary. The benign count given for the re-extracted Bot-IoT data could not be reconciled with the released Bot-IoT data [24], and the paper does not explain it. Not counted as chosen after drafting, because it was added for what the check found, and the §4.2 and §8 sentences were rewritten around it |
-| [40] | Hora et al. 2026, IEEE Access 14, 47355–47365 | Section G, record 31, and C17 (I16) | The source is traffic from emulated IoT devices (EmuIoT-VT, 28,000 flows, 82 features). The target is CICIoT2023 pcaps re-extracted with the same workflow. Labels are binary, and identifiers that do not transfer were removed (not named). The model is fully fine-tuned on a target sample of 20% of the source size, split 70:15:15 at random. After fine-tuning, F1 was 0.967 (six-layer DNN), 0.962 (four-layer DNN), 0.956 (TabNet) and 0.801 (CNN) | No zero-shot result and no target-only baseline, so the study does not show how much the source data helped. Reported in Table 3 as "after fine-tuning only" and in §4.2 with that limit. Not counted as chosen after drafting, for the same reason as [39] |
-| [45] | de Oliveira et al. 2025, IEEE Access 13, 129419–129431 | C18 (S8) | Binary labels, 44 flow features over 60-second intervals and a random 40:30:30 split. F-measure was 0.92 to 1.00 within each of UNSW-NB15, a CIC-IDS dataset and Bot-IoT. When models were trained on one and tested on another, it was 0.02 to 0.68, mostly below 0.35 | The flow extractor is not named, and removal of IP addresses and ports is not stated. The dataset named "CS-CIC-IDS" is cited to the CIC-IDS2017 paper. The paper's own ensemble combines classifiers trained on all three datasets, so it is not a cross-dataset test. Table 3 uses only the single-dataset results. Model selection used the test split. Counted as chosen after drafting, because it supports a claim that was already drafted |
-| [42] | Ismail et al. 2025, IEEE Access 13, 73468–73485 | Both searches, C4 (rank 2, also C14, rank 2, coded INC in `records_log.csv`) and C17 (I2). Full text obtained by us | Each dataset has a random 70:30 split after resampling that keeps class proportions, with IP addresses and ports removed. Within TON_IoT, micro-F1 was 0.876 (decision tree) to 0.978 (LightGBM). For transfer, models were trained on TON_IoT with 7 shared features and the classes Normal, DoS and Backdoor, and tested on WUSTL-IIoT-2021. Accuracy was 96.25% (decision tree), 96.02% (bagging), about 93.3% (random forest, stacking) and 80.26% (LightGBM) | Runs against the paper's conclusion, so it was added. Only accuracy is reported for transfer. By the authors' account WUSTL-IIoT-2021 has fewer than 8% attack samples, so a detector that labels every flow normal would score above 92%. The random forest and stacking results are close to that. The text does not say whether the resampled or the original WUSTL data were used for testing. Not counted as chosen after drafting |
-| [41] | Cerasuolo et al. 2025, Eng. Appl. Artif. Intell. 144, 110143 | C18 (S1), full text obtained by us (author version) | Edge-IIoT, TON_IoT and IoT-NID were re-extracted from raw traffic into biflows. The input is the first 10 packets of each biflow with 4 fields (packet length, inter-arrival time, direction, TCP window), so it has no addresses or ports. Labels were mapped to one shared set of classes. The split is a random 70:30 hold-out with 10 seeds. Binary F1 was 98.0% to 99.98% within each dataset. Across the six source-target pairs, binary F1 was 32.5% to 70.6% and AUC 46.0% to 80.3% | Supports the paper's conclusion, with one extractor and matched labels, so it is among the cleaner tests. Counted as chosen after drafting, because it supports a claim already drafted |
+| [40] | Gutiérrez-Portela et al. 2023, IEEE Access 11, 70542–70559 | Section G, record 28 | The study builds a new testbed dataset, IDSAI, with 1 million samples (500,000 benign, 10 intrusion types with 50,000 each) and 19 features. IP addresses and ports are deleted. Within IDSAI, an 80:20 hold-out gave about 94% binary accuracy (92% multiclass). In scenario 3, models trained on IDSAI and tested on Bot-IoT traffic re-extracted to the same 19 features kept 89.74% (extra trees) to over 94% (XGBoost) binary accuracy | Contradicts the paper's transfer conclusion in part, so it was added. Only accuracy is reported. The attack classes of the two datasets differ, so labels were reduced to binary. The benign count given for the re-extracted Bot-IoT data could not be reconciled with the released Bot-IoT data [25], and the paper does not explain it. Not counted as chosen after drafting, because it was added for what the check found, and the §4.2 and §8 sentences were rewritten around it |
+| [41] | Hora et al. 2026, IEEE Access 14, 47355–47365 | Section G, record 31, and C17 (I16) | The source is traffic from emulated IoT devices (EmuIoT-VT, 28,000 flows, 82 features). The target is CICIoT2023 pcaps re-extracted with the same workflow. Labels are binary, and identifiers that do not transfer were removed (not named). The model is fully fine-tuned on a target sample of 20% of the source size, split 70:15:15 at random. After fine-tuning, F1 was 0.967 (six-layer DNN), 0.962 (four-layer DNN), 0.956 (TabNet) and 0.801 (CNN) | No zero-shot result and no target-only baseline, so the study does not show how much the source data helped. Reported in Table 3 as "after fine-tuning only" and in §4.2 with that limit. Not counted as chosen after drafting, for the same reason as [40] |
+| [46] | de Oliveira et al. 2025, IEEE Access 13, 129419–129431 | C18 (S8) | Binary labels, 44 flow features over 60-second intervals and a random 40:30:30 split. F-measure was 0.92 to 1.00 within each of UNSW-NB15, a CIC-IDS dataset and Bot-IoT. When models were trained on one and tested on another, it was 0.02 to 0.68, mostly below 0.35 | The flow extractor is not named, and removal of IP addresses and ports is not stated. The dataset named "CS-CIC-IDS" is cited to the CIC-IDS2017 paper. The paper's own ensemble combines classifiers trained on all three datasets, so it is not a cross-dataset test. Table 3 uses only the single-dataset results. Model selection used the test split. Counted as chosen after drafting, because it supports a claim that was already drafted |
+| [43] | Ismail et al. 2025, IEEE Access 13, 73468–73485 | Both searches, C4 (rank 2, also C14, rank 2, coded INC in `records_log.csv`) and C17 (I2). Full text obtained by us | Each dataset has a random 70:30 split after resampling that keeps class proportions, with IP addresses and ports removed. Within TON_IoT, micro-F1 was 0.876 (decision tree) to 0.978 (LightGBM). For transfer, models were trained on TON_IoT with 7 shared features and the classes Normal, DoS and Backdoor, and tested on WUSTL-IIoT-2021. Accuracy was 96.25% (decision tree), 96.02% (bagging), about 93.3% (random forest, stacking) and 80.26% (LightGBM) | Runs against the paper's conclusion, so it was added. Only accuracy is reported for transfer. By the authors' account WUSTL-IIoT-2021 has fewer than 8% attack samples, so a detector that labels every flow normal would score above 92%. The random forest and stacking results are close to that. The text does not say whether the resampled or the original WUSTL data were used for testing. Not counted as chosen after drafting |
+| [42] | Cerasuolo et al. 2025, Eng. Appl. Artif. Intell. 144, 110143 | C18 (S1), full text obtained by us (author version) | Edge-IIoT, TON_IoT and IoT-NID were re-extracted from raw traffic into biflows. The input is the first 10 packets of each biflow with 4 fields (packet length, inter-arrival time, direction, TCP window), so it has no addresses or ports. Labels were mapped to one shared set of classes. The split is a random 70:30 hold-out with 10 seeds. Binary F1 was 98.0% to 99.98% within each dataset. Across the six source-target pairs, binary F1 was 32.5% to 70.6% and AUC 46.0% to 80.3% | Supports the paper's conclusion, with one extractor and matched labels, so it is among the cleaner tests. Counted as chosen after drafting, because it supports a claim already drafted |
 
-**Effect on the counts.** Table 3 grows from 9 to 14 studies. Thirteen test transfer without retraining, and Hora et al. [40] does not. Of the thirteen, eleven report poor transfer. The other two, Gutiérrez-Portela et al. [39] and Ismail et al. [42], report little loss but only in accuracy, and in Ismail et al. on test data that are over 92% benign. Seven of the fourteen transfer between IoT datasets, six of them without retraining. The five added studies are [39], [40], [41], [42] and [45], the same five that §2 describes as identified through later checks or the transfer search. Ismail et al. [42] had also been returned by C4. Chizari et al. [44], named during pre-submission review, is recorded in Section B and is not one of the five.
+**Effect on the counts.** Table 3 grows from 9 to 14 studies. Thirteen test transfer without retraining, and Hora et al. [41] does not. Of the thirteen, eleven report poor transfer. The other two, Gutiérrez-Portela et al. [40] and Ismail et al. [43], report little loss but only in accuracy, and in Ismail et al. on test data that are over 92% benign. Seven of the fourteen transfer between IoT datasets, six of them without retraining. The five added studies are [40], [41], [42], [43] and [46], the same five that §2 describes as identified through later checks or the transfer search. Ismail et al. [43] had also been returned by C4. Chizari et al. [45], named during pre-submission review, is recorded in Section B and is not one of the five.
 
 
 ## J. Grading rule and sensitivity checks for Table 3
 
 **Rule for "transferred poorly".** A study counts as transferring poorly if any reported cross-environment F1, macro-F1, AUC, balanced accuracy or attack recall falls below 0.80, or at least 0.15 below its within-environment value, so a study with mixed pairs counts as poor. Accuracy without a class-balanced baseline is indeterminate. Results reported only after fine-tuning are not counted.
 
+Both cut-offs are working choices, not published standards. At an F1 of 0.80 a detector already makes one error for every two attacks it catches. A drop of 0.15 marks a detector that stays above 0.80 but has lost much of a near-perfect score. Studies that test more models or dataset pairs have more chances to fail the rule, and a detector that is weak in its own environment fails without any drop (see Section K, "Drop from the within-environment score").
+
 | Ref | Study | Score used | Verdict |
 |---|---|---|---|
-| [32] | Rodríguez et al. 2026 | Average F1 above 0.99 within; below 0.50 across for every model except a multilayer perceptron | Poor |
-| [33] | Bilal et al. 2026 | Macro-F1 up to 0.98 within; up to 0.30 lower across | Poor (drop of 0.15 or more) |
-| [38] | Jin 2026 | AUC 0.68 to 0.76 across (random windows); near chance (LOCO) | Poor |
-| [39] | Gutiérrez-Portela et al. 2023 | Accuracy 89.7% to over 94% across; no class-balanced metric | Indeterminate |
-| [40] | Hora et al. 2026 | F1 0.80 to 0.97 after fine-tuning only; no zero-shot result | Not counted |
-| [41] | Cerasuolo et al. 2025 | Binary F1 0.33 to 0.71; AUC 0.46 to 0.80 | Poor |
-| [42] | Ismail et al. 2025 | Accuracy 80% to 96%, with under 8% attacks in the test data | Indeterminate |
-| [43] | Elangovan et al. 2026 | Macro-F1 0.63 to 0.75 (0.84 to 0.96 within) | Poor |
-| [44] | Chizari et al. 2026 | Source-only macro-F1 0.50 to 0.56 | Poor |
-| [35] | Layeghy and Portmann 2023 | F1 0.00 to 0.95 across; supervised decay 56% | Poor (mixed pairs) |
-| [45] | de Oliveira et al. 2025 | F-measure 0.02 to 0.68 across | Poor |
-| [34] | Cantone et al. 2024 | Near chance for most pairs | Poor |
-| [36] | D'hooge et al. 2020 | Balanced accuracy mostly 50% to 80% | Poor |
-| [37] | Ha Thanh 2026 | Random forest attack recall 0 zero-shot | Poor |
+| [33] | Rodríguez et al. 2026 | Average F1 above 0.99 within; below 0.50 across for every model except a multilayer perceptron | Poor |
+| [34] | Bilal et al. 2026 | Macro-F1 up to 0.98 within; up to 0.30 lower across | Poor (drop of 0.15 or more) |
+| [39] | Jin 2026 | Mean AUC by method 0.56 to 0.76 across (random windows) and 0.49 to 0.67 (LOCO) | Poor |
+| [40] | Gutiérrez-Portela et al. 2023 | Accuracy 89.7% to over 94% across; no class-balanced metric | Indeterminate |
+| [41] | Hora et al. 2026 | F1 0.80 to 0.97 after fine-tuning only; no zero-shot result | Not counted |
+| [42] | Cerasuolo et al. 2025 | Binary F1 0.33 to 0.71; AUC 0.46 to 0.80 | Poor |
+| [43] | Ismail et al. 2025 | Accuracy 80% to 96%, with under 8% attacks in the test data | Indeterminate |
+| [44] | Elangovan et al. 2026 | Macro-F1 0.63 to 0.75 (0.84 to 0.96 within) | Poor |
+| [45] | Chizari et al. 2026 | Source-only macro-F1 0.50 to 0.56 | Poor |
+| [36] | Layeghy and Portmann 2023 | F1 0.00 to 0.95 across; supervised decay 56% | Poor (mixed pairs) |
+| [46] | de Oliveira et al. 2025 | F-measure 0.02 to 0.68 across | Poor |
+| [35] | Cantone et al. 2024 | Near chance for most pairs | Poor |
+| [37] | D'hooge et al. 2020 | Balanced accuracy mostly 50% to 80% | Poor |
+| [38] | Ha Thanh 2026 | Random forest attack recall 0 zero-shot | Poor |
 
 Of the 13 studies tested without retraining, 11 are poor and 2 indeterminate.
 
-**Sensitivity without sources chosen after drafting.** Removing the five rows of Table 3 for these sources ([45], [41], [43], [38], [44]) leaves nine studies. Hora et al. [40] reports results only after fine-tuning, so eight tested without retraining. Six of the eight transferred poorly ([32], [33], [34], [35], [36], [37]) and two are indeterminate ([39], [42]). Without these sources, some claims lose their only support or part of it.
-- The forward-in-time result rests on [43].
-- The evidence on adaptation without target labels rests on [38], with the CORAL result in [44].
-- One of the two studies of labelled adaptation is [44]. Ha Thanh [37] remains.
-- One of the three same-extractor studies with matched classes is [41]. Rodríguez [32] and D'hooge [36] remain.
+**Sensitivity without sources chosen after drafting.** Removing the five rows of Table 3 for these sources ([46], [42], [44], [39], [45]) leaves nine studies. Hora et al. [41] reports results only after fine-tuning, so eight tested without retraining. Six of the eight transferred poorly ([33], [34], [35], [36], [37], [38]) and two are indeterminate ([40], [43]). Without these sources, some claims lose their only support or part of it.
+- The forward-in-time result rests on [44].
+- The evidence on adaptation without target labels rests on [39], with the CORAL result in [45].
+- One of the two studies of labelled adaptation is [45]. Ha Thanh [38] remains.
+- One of the three same-extractor studies with matched classes is [42]. Rodríguez [33] and D'hooge [37] remain.
 
-**Claims resting on a single source.** These are the forward-in-time result (Elangovan et al. [43]), the flow-exporter cause (Sarhan et al. [10]), the unreliability of explanation methods (Warnecke et al. [54]) and language-model transfer (Erol and Demirci [56]).
+**Claims resting on a single source.** These are the forward-in-time result (Elangovan et al. [44]), the flow-exporter cause (Sarhan et al. [11]), the unreliability of explanation methods (Warnecke et al. [55]) and language-model transfer (Erol and Demirci [57]).
 
 **Adaptation without target labels.** Both studies below were read in full.
 
-Chizari et al. [44] benchmark GGA (single source) and JSTN (multiple sources) as semi-supervised heterogeneous domain adaptation, with labelled target flows at ratios of 1:50, 1:10 and 1:5. They state that unsupervised heterogeneous domain adaptation is not evaluated. Their CORAL baseline uses no target labels. In setting C1 (CIC-IDS2017 to Edge-IIoTset), macro-F1 was 0.558 source-only, 0.669 with CORAL and 0.940 target-only. The paper reports this CORAL gain.
+Chizari et al. [45] benchmark GGA (single source) and JSTN (multiple sources) as semi-supervised heterogeneous domain adaptation, with labelled target flows at ratios of 1:50, 1:10 and 1:5. They state that unsupervised heterogeneous domain adaptation is not evaluated. Their CORAL baseline uses no target labels. In setting C1 (CIC-IDS2017 to Edge-IIoTset), macro-F1 was 0.558 source-only, 0.669 with CORAL and 0.940 target-only. The paper reports this CORAL gain.
 
-In Jin [38], under random splits, DANN gave modest gains that were not significant over 20 seeds. Domain-aware checkpointing gave about +0.053 target ROC-AUC over 3 seeds, also not significant, although the AP gains were. Under leave-one-capture-out testing, adaptation fell to near-chance ranking and could underperform simple baselines. The authors conclude that adaptation does not reliably close the gap.
+In Jin [39], under random splits, DANN gave modest gains that were not significant over 20 seeds. Domain-aware checkpointing gave about +0.053 target ROC-AUC over 3 seeds, also not significant, although the AP gains were. Under leave-one-capture-out testing, adaptation fell to near-chance ranking and could underperform simple baselines. The authors conclude that adaptation does not reliably close the gap.
 
 The GGA and JSTN papers by Wu et al. (IEEE Internet of Things Journal; R00045 and R00010, records I45 and I10 of C17) were read in full in the complete screening (Section K). Both use labelled target samples, so they are not among the 61 decidable studies, and they are not cited.
 
@@ -477,22 +481,22 @@ The GGA and JSTN papers by Wu et al. (IEEE Internet of Things Journal; R00045 an
 
 | Ref | Disjoint split (session, device, capture or time) | Extractor or feature set named | Identifier removal stated |
 |---|---|---|---|
-| [32] | No (partitions within, whole dataset across) | Yes (Zeek) | Yes |
-| [33] | Yes (clients by device type) | No (40 shared features) | Yes |
-| [38] | Yes (leave-one-capture-out) | Yes (packet-window statistics) | No |
-| [39] | No (random) | Partly (19 Bot-IoT features) | Yes |
-| [40] | No (random) | Partly (same workflow) | Yes, fields not named |
-| [41] | No (random) | Yes (first 10 packets) | Yes (packet fields only) |
-| [42] | No (random) | No (7 shared features) | Yes |
-| [43] | Yes (forward in time) | No (shared released features) | Yes |
-| [44] | Not stated (fixed target test set) | No | No |
-| [35] | Not stated | Yes (NetFlow v2) | No |
-| [45] | No (random) | No | No |
-| [34] | No (random) | Partly (CIC and LycoS pairs) | Yes |
-| [36] | No (cross-validated) | Yes (CICFlowMeter) | Yes (IPs) |
-| [37] | No (random) | No (8 shared features) | Partly (IPs; ports kept) |
+| [33] | No (partitions within, whole dataset across) | Yes (Zeek) | Yes |
+| [34] | Yes (clients by device type) | No (40 shared features) | Yes |
+| [39] | Yes (leave-one-capture-out) | Partly (same window statistics, but packet length comes from an HTTP field for IP and from the frame for BLE) | No |
+| [40] | No (random) | Partly (19 Bot-IoT features) | Yes |
+| [41] | No (random) | Partly (same workflow) | Yes, fields not named |
+| [42] | No (random) | Yes (first 10 packets) | Yes (packet fields only) |
+| [43] | No (random) | No (7 shared features) | Yes |
+| [44] | Yes (forward in time) | No (shared released features) | Yes |
+| [45] | Not stated (fixed target test set) | No | No |
+| [36] | Not stated | Yes (NetFlow v2) | No |
+| [46] | No (random) | No | No |
+| [35] | No (random) | Partly (CIC and LycoS pairs) | Yes |
+| [37] | No (cross-validated) | Yes (CICFlowMeter) | Yes (IPs) |
+| [38] | No (random) | No (8 shared features) | Partly (IPs; ports kept) |
 
-Three of the fourteen use a disjoint split, and five name one extractor for all datasets.
+Three of the fourteen use a disjoint split, and four name one extractor for all datasets.
 
 Kostas, Just and Lones (R01091, Computer Networks) was read in full in the complete screening and graded poor (Section K). It is counted among the 45 poor studies but is not cited.
 
@@ -527,7 +531,7 @@ Both authors took the following decisions.
 
 Four conference papers passed the filter before their CORE ranks were confirmed and fall below the rule: R00274 (IFIP Networking, B), R00023 (TrustCom, B), R00803 (IJCNN, B) and R01529 (HICSS, not ranked since 2020). They were read in full and stay in the 205, but none is among the 61 decidable studies. Their full-text grades are joined to their records in the screening log and do not add screening rows or reviewer checks.
 
-Five of the 205 are cited in the paper. One is Erol and Demirci [56] (R01198, poor). The other four, listed at the start of this supplement, were chosen after drafting as examples: Kateb et al. [46] (R01396), Patil and Deore [47] (R01514), Manuel M L et al. [48] (R01124) and Kumar et al. [49] (R01443).
+Five of the 205 are cited in the paper. One is Erol and Demirci [57] (R01198, poor). The other four, listed at the start of this supplement, were chosen after drafting as examples: Kateb et al. [47] (R01396), Patil and Deore [48] (R01514), Manuel M L et al. [49] (R01124) and Kumar et al. [50] (R01443).
 
 One further study, IoTEnsemble (R01486, ESORICS 2022, CORE A), met the venue rule but was removed in error because its record names only the series (LNCS). We were unable to obtain the full text at the time, so it was not graded and is not in any count.
 
@@ -552,11 +556,28 @@ Of the studies whose own method adapts without target labels, 7 of 13 meet the r
 | Reading | Poor / decidable | Indeterminate |
 |---|---|---|
 | As in the paper, all 205 (baselines count, figures read, accuracy-only indeterminate, later-period separate) | 45 / 61 | 9 |
-| Only each study's own proposed model graded (all 205) | 34 / 61 | 9 |
+| Only each study's own proposed model graded (all 205) | 34 / 61 (56%, 95% Wilson interval 43% to 67%) | 9 |
+| Cut-off of 0.70 on the cross-environment score, no drop criterion (all 205) | at least 32 / 61 | 9 |
 | Without the four studies on sensor, process or URL data (all 205) | 44 / 57 | 9 |
 | Table 3 of the paper (14 studies, separate set) | 11 / 11 decidable of 13 tested without retraining | 2 |
 
 **Size of the shortfall.** Among the 45 poor studies, at least one counted cross-environment score (F1, macro-F1, AUC, balanced accuracy or attack recall, for any tested model, baselines included) was below 0.70 in at least 32 and below 0.50 in at least 25. Values read from figures are included. Below 0.50 (25): R00043, R00054, R00143, R00165, R00240, R00334, R00382, R00429, R00570, R01024, R01080, R01091, R01131, R01145, R01157, R01284, R01396, R01405, R01414, R01445, R01468, R01497, R01514, R01523, R01584. From 0.50 to below 0.70 (7): R00106, R01047, R01152, R01164, R01316, R01337, R01512. The other 13 are not counted here. In 11 (R00029, R00487, R00515, R00584, R01031, R01039, R01209, R01443, R01473, R01528, R01565) the lowest recorded score is 0.70 or higher. In R01055 the lowest score is not recorded, and in R01198 it is uncertain whether the lowest score (0.66, a baseline) comes from a cross-dataset test.
+
+**Drop from the within-environment score.** For 19 of the 45 poor studies, the screening log or the tables below record a cross-environment score at least 0.15 below a within-environment score on the same metric. This coding uses the recorded values and was not repeated from the full texts.
+
+| Recorded evidence | Count | Studies |
+|---|---|---|
+| Drop of at least 0.15 on the same metric | 19 | R00143, R00240, R00334, R00382, R00570, R00584, R01031, R01039, R01047, R01080, R01091, R01157, R01284, R01316, R01396, R01414, R01443, R01514, R01565 |
+| Drop smaller than 0.15 | 2 | R00515, R01209 |
+| Own model drops by less than 0.15, and the failing baselines have no within-environment score of their own recorded | 4 | R01152, R01337, R01445, R01473 |
+| Within-environment result recorded only as accuracy or in words | 8 | R00106, R00165, R00487, R01198, R01405, R01468, R01523, R01528 |
+| No within-environment score recorded | 10 | R00029, R00043, R00054, R00429, R01024, R01131, R01164, R01497, R01512, R01584 |
+| Other: failing baseline scores not recorded (R01055); score already below 0.80 when trained on site, pairing unclear (R01145) | 2 | R01055, R01145 |
+| **Total** | **45** | |
+
+For R00143, the log notes that the paper does not say whether the trained model or only the selected features were moved to the target.
+
+**Studies set aside for target labels or fine-tuning.** For 8 of the 25, the log or the tables below record an F1, macro-F1 or recall after adaptation. All recorded scores are 0.86 or above in six (R00250, R00329, R01341, R01452, R01507, R01594), and some fall below 0.70 in two (R01469, R01597). None of the 25 has such a score recorded before adaptation, so the gain from the labels is unknown.
 
 ### Studies first graded Unclear and re-graded
 
